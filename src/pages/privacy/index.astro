@@ -1,17 +1,15 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { PRIVACY_CONTACT } from '../../config/site';
 ---
 <Base lang="en" title="Privacy | LearnToSeeMore" description="How LearnToSeeMore handles data, analytics, and embedded video." canonical="/privacy/">
   <section class="page-intro"><div class="eyebrow">Privacy</div><h1>Privacy</h1>
-  <p class="lede">DRAFT — placeholder structure for V6.1. Final copy pending the data inventory review; do not publish until approved.</p></section>
+  <p class="lede">Learn to See More™ Privacy Notice. Effective on the date this page is published. Operated by Learn to See More. Contact: contact@learntoseemore.com.</p></section>
   <section class="section article-copy">
-    <h2>Who we are</h2><p>[Controller identity and contact to be confirmed{PRIVACY_CONTACT ? `: ${PRIVACY_CONTACT}` : ''}.]</p>
-    <h2>Analytics</h2><p>[Google Analytics 4, consent-first: no analytics code loads before you accept. No advertising signals or remarketing. Events and parameters to be listed in final copy.]</p>
-    <h2>Cookies and storage</h2><p>[Consent choice stored locally in your browser. Analytics cookies only after consent. Details pending final copy.]</p>
-    <h2>Embedded video</h2><p>[YouTube videos load only after you click play (click-to-load, youtube-nocookie domain). YouTube may then set its own cookies.]</p>
-    <h2>Support links</h2><p>[Ko-fi support link: ordinary external link; Ko-fi's own privacy policy applies there.]</p>
-    <h2>Your choices</h2><p>[How to withdraw consent / contact us — pending final copy.]</p>
-    <h2>Changes</h2><p>[Effective date and change notice — pending final copy.]</p>
+    <h2>Visiting the site</h2><p>You can browse without an account. We have no on-site submission forms. We use Cloudflare to deliver and protect the site. It processes your IP address, browser information and request details. Our pages request fonts from Google Fonts, so Google can receive your IP address and browser request information even if you decline Google Analytics.</p>
+    <h2>Two kinds of measurement</h2><p>We use Cloudflare Web Analytics to measure visits and page performance without analytics cookies. We configure Cloudflare to exclude visitors it estimates are in the European Economic Area, the UK or Switzerland from this measurement. This exclusion does not affect Cloudflare's delivery of the site.</p>
+    <p>If you select Accept, Google Analytics 4 (GA4) uses cookies such as _ga to distinguish browsers and measure visits. We use this information to understand which pages, artworks and collections people view, page and video languages, language changes, video starts, progress at 25%, 50% and 75%, completions and where visitors click support links. We disable Google Signals and deny advertising storage, advertising data use and ad personalization in our GA4 settings.</p>
+    <p>If you decline, GA4 stays off. We save your choice in this browser's local storage under lts-consent-v1. This choice controls GA4 only. To change your choice or withdraw consent, clear this site's data in your browser (which removes the stored choice and analytics cookies) or email contact@learntoseemore.com. Withdrawal applies going forward.</p>
+    <h2>Videos and support</h2><p>We load YouTube's privacy-enhanced player only when you choose to load a video. YouTube then receives connection information and may process playback activity even if GA4 is off. Clicking a support link opens Ko-fi, where its own privacy policy applies.</p>
+    <h2>Email and your rights</h2><p>Email contact@learntoseemore.com with questions or privacy requests. Our mail providers forward your address and message so we can reply. Depending on applicable law, you may request access, correction, deletion, restriction or portability, object to processing, or complain to a data protection authority.</p>
   </section>
 </Base>

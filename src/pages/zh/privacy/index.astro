@@ -1,17 +1,15 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { PRIVACY_CONTACT } from '../../../config/site';
 ---
 <Base lang="zh" title="隐私说明 | LearnToSeeMore" description="LearnToSeeMore 如何处理数据、统计与嵌入视频。" canonical="/zh/privacy/">
   <section class="page-intro"><div class="eyebrow">隐私</div><h1>隐私说明</h1>
-  <p class="lede">草稿——V6.1 占位结构。最终文案待数据清单审核后确定，未经批准不得发布。</p></section>
+  <p class="lede">Learn to See More™ 隐私说明。生效日期为本页发布之日。运营方：Learn to See More。联系方式：contact@learntoseemore.com。</p></section>
   <section class="section article-copy">
-    <h2>我们是谁</h2><p>[数据控制者身份与联系方式待确认{PRIVACY_CONTACT ? `：${PRIVACY_CONTACT}` : ''}。]</p>
-    <h2>网站统计</h2><p>[Google Analytics 4，同意优先：你同意前不加载任何统计代码；不使用广告信号或再营销。事件与参数将在最终文案中列明。]</p>
-    <h2>Cookie 与本地存储</h2><p>[同意选择保存在你的浏览器本地；统计 Cookie 仅在同意后设置。细节待最终文案。]</p>
-    <h2>嵌入视频</h2><p>[YouTube 视频在你点击播放后才加载（点击加载，youtube-nocookie 域名）；此后 YouTube 可能设置其自身 Cookie。]</p>
-    <h2>支持链接</h2><p>[Ko-fi 支持链接为普通外部链接，适用 Ko-fi 自身的隐私政策。]</p>
-    <h2>你的选择</h2><p>[如何撤回同意／联系我们——待最终文案。]</p>
-    <h2>变更</h2><p>[生效日期与变更通知——待最终文案。]</p>
+    <h2>访问网站</h2><p>您无需注册即可浏览，站内没有信息提交表单。我们通过 Cloudflare 提供网站服务并保障安全。Cloudflare 会处理您的 IP 地址、浏览器信息和请求详情。网页会向 Google Fonts 请求字体，因此即使您拒绝 Google Analytics，Google 仍可能收到您的 IP 地址和浏览器请求信息。</p>
+    <h2>两种统计服务</h2><p>我们使用 Cloudflare Web Analytics 统计访问情况和页面性能，该服务不使用分析 Cookie。我们已将其设置为排除 Cloudflare 推断位于欧洲经济区、英国或瑞士的访客。这项排除设置不影响 Cloudflare 向您提供网站服务。</p>
+    <p>只有在您选择接受后，Google Analytics 4（GA4）才会使用 _ga 等 Cookie 来区分浏览器并统计访问情况。我们借此了解访客浏览了哪些页面、作品和专题，页面及视频使用的语言，语言切换情况，视频开始播放、播放至 25%、50%、75% 及播放完毕的情况，以及访客点击支持链接的位置。我们在 GA4 中关闭了 Google Signals，并禁用了广告存储、广告用途的数据使用和个性化广告。</p>
+    <p>如果您拒绝，GA4 将保持关闭。我们将您的选择保存在当前浏览器的本地存储中，键名为 lts-consent-v1。该选择仅控制 GA4。如需更改选择或撤回同意，请在浏览器中清除本站数据（将删除已保存的选择和分析 Cookie），或发邮件至 contact@learntoseemore.com。撤回对今后的处理生效。</p>
+    <h2>视频与支持</h2><p>只有当您选择加载视频时，我们才会加载 YouTube 隐私增强型播放器。届时，即使 GA4 已关闭，YouTube 仍会收到连接信息，并可能处理播放活动。点击支持链接会打开 Ko-fi 网站，届时适用该网站的隐私政策。</p>
+    <h2>邮件与您的权利</h2><p>如有疑问或希望行使隐私权，请联系 contact@learntoseemore.com。邮件服务商会转发您的邮箱地址和邮件内容，以便我们回复。根据适用法律，您可能有权要求访问、更正、删除、限制处理或转移个人信息，反对特定处理，或向数据保护机构投诉。</p>
   </section>
 </Base>
