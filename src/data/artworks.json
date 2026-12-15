@@ -1264,6 +1264,11 @@
         "approvedBy": "Min",
         "date": "2026-12-14"
       }
+    },
+    "detailImage": "/images/anne-of-cleves-headdress.jpg",
+    "detailCaption": {
+      "en": "Detail: the headdress, enlarged.",
+      "zh": "细节：头饰放大图。"
     }
   },
   {
@@ -1283,7 +1288,7 @@
       "zh": ""
     },
     "hook": {
-      "en": "A king and a god stand above a whole world of written law.",
+      "en": "A king and a god above a whole world of written law.",
       "zh": "一块黑色石碑，怎样把古巴比伦的法律刻成一座纪念碑？"
     },
     "alt": {
@@ -1788,6 +1793,11 @@
         "approvedBy": "Min",
         "date": "2026-12-14"
       }
+    },
+    "detailImage": "/images/hermaphroditus-front.jpg",
+    "detailCaption": {
+      "en": "The other side of the sculpture.",
+      "zh": "雕塑的另一面。"
     }
   },
   {
@@ -3403,6 +3413,11 @@
         "approvedBy": "Min",
         "date": "2026-12-14"
       }
+    },
+    "detailImage": "/images/raft-ship-detail.jpg",
+    "detailCaption": {
+      "en": "Detail: the distant ship on the horizon.",
+      "zh": "细节：地平线上的远处船只。"
     }
   },
   {

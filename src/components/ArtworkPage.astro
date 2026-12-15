@@ -17,6 +17,7 @@ const canonical = `${zh ? '/zh' : ''}/artworks/${artwork.slug}/`;
     <img src={artwork.image} alt={artwork.alt[lang]} fetchpriority="high" />
     <figcaption class="caption">{zh ? '图片：' : 'Image: '}{artwork.imageCredit.credit} · {artwork.imageCredit.licence}</figcaption>
   </figure>
+  {artwork.detailImage && <figure class="hero-image"><img src={artwork.detailImage} alt={artwork.detailCaption[lang]} loading="lazy" /><figcaption class="caption">{artwork.detailCaption[lang]}</figcaption></figure>}
   <section class="watch" id="watch">
     <h2>{zh ? '观看视频' : 'Watch the video'}</h2>
     <p>{copy.watch}</p>
