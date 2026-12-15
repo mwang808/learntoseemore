@@ -1,9 +1,11 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import brand from '../../../data/brand.json';
+import { KO_FI_URL } from '../../../config/site';
 const lang = 'zh'; const b = brand[lang].about;
 ---
 <Base lang={lang} title={b.title} description={b.description} canonical="/zh/about/">
-  <section class="page-intro"><div class="eyebrow">关于</div><h1>关于 LearnToSeeMore</h1><p class="lede">{b.lede}</p></section>
+  <section class="page-intro"><div class="eyebrow">关于</div><h1>关于我们</h1><p class="lede">{b.lede}</p></section>
   <section class="about-grid">{b.sections.map(s => <div><h2>{s.heading}</h2><p>{s.text}</p></div>)}</section>
+  {KO_FI_URL && <section class="section"><p><a class="text-link" data-support-link="about" href={KO_FI_URL} target="_blank" rel="noopener">支持我们 ↗</a></p></section>}
 </Base>

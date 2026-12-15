@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { PRIVACY_CONTACT } from '../../config/site';
+---
+<Base lang="en" title="Privacy | LearnToSeeMore" description="How LearnToSeeMore handles data, analytics, and embedded video." canonical="/privacy/">
+  <section class="page-intro"><div class="eyebrow">Privacy</div><h1>Privacy</h1>
+  <p class="lede">DRAFT — placeholder structure for V6.1. Final copy pending the data inventory review; do not publish until approved.</p></section>
+  <section class="section article-copy">
+    <h2>Who we are</h2><p>[Controller identity and contact to be confirmed{PRIVACY_CONTACT ? `: ${PRIVACY_CONTACT}` : ''}.]</p>
+    <h2>Analytics</h2><p>[Google Analytics 4, consent-first: no analytics code loads before you accept. No advertising signals or remarketing. Events and parameters to be listed in final copy.]</p>
+    <h2>Cookies and storage</h2><p>[Consent choice stored locally in your browser. Analytics cookies only after consent. Details pending final copy.]</p>
+    <h2>Embedded video</h2><p>[YouTube videos load only after you click play (click-to-load, youtube-nocookie domain). YouTube may then set its own cookies.]</p>
+    <h2>Support links</h2><p>[Ko-fi support link: ordinary external link; Ko-fi's own privacy policy applies there.]</p>
+    <h2>Your choices</h2><p>[How to withdraw consent / contact us — pending final copy.]</p>
+    <h2>Changes</h2><p>[Effective date and change notice — pending final copy.]</p>
+  </section>
+</Base>

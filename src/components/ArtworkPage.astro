@@ -10,7 +10,7 @@ const related = allArtworks.filter(a => artwork.related?.includes(a.id) && a.id 
 const title = artwork.title[lang];
 const canonical = `${zh ? '/zh' : ''}/artworks/${artwork.slug}/`;
 ---
-<Base lang={lang} title={`${title} | LearnToSeeMore`} canonical={canonical} description={artwork.hook[lang]} socialImage={artwork.image || undefined}>
+<Base lang={lang} title={`${title} | LearnToSeeMore`} canonical={canonical} description={artwork.hook[lang]} socialImage={artwork.image || undefined} analytics={{ pageType: 'artwork', artworkSlug: artwork.slug, collection: 'louvre-masterpieces' }}>
   <div class="breadcrumb"><a href={zh ? '/zh/louvre-masterpieces/' : '/louvre-masterpieces/'}>{zh ? '卢浮宫名作' : 'Louvre Masterpieces'}</a> / {title}</div>
   <header class="artwork-head"><div class="eyebrow">{zh ? '卢浮宫馆藏' : 'Louvre collection'}</div><h1>{title}</h1><div class="other-title">{artwork.title[zh ? 'en' : 'zh']}</div><p class="hook">{artwork.hook[lang]}</p></header>
   <figure class="hero-image">
@@ -24,7 +24,13 @@ const canonical = `${zh ? '/zh' : ''}/artworks/${artwork.slug}/`;
       <button type="button" data-video-lang="en" aria-pressed={!zh}>English · {artwork.videos.en.duration}</button>
       <button type="button" data-video-lang="zh" aria-pressed={zh}>中文 · {artwork.videos.zh.duration}</button>
     </div>
-    <div class="video-frame"><iframe data-video-frame src={`https://www.youtube-nocookie.com/embed/${video.id}`} title={zh ? '中文版视频' : 'English video'} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="video-frame">
+      <button type="button" class="video-facade" data-video-facade aria-label={zh ? '播放视频' : 'Play video'}>
+        <img src={artwork.image} alt="" loading="lazy" />
+        <span class="video-play" aria-hidden="true">▶</span>
+        <span class="video-facade-note">{zh ? '点击后加载 YouTube 视频' : 'Click to load the YouTube video'}</span>
+      </button>
+    </div>
     <p class="caption"><a class="text-link" data-video-link href={video.url} target="_blank" rel="noopener">{zh ? '在 YouTube 观看' : 'Watch on YouTube'} ↗</a></p>
   </section>
   <div class="art-layout">
@@ -44,15 +50,68 @@ const canonical = `${zh ? '/zh' : ''}/artworks/${artwork.slug}/`;
     <p><strong>{zh ? '图片署名：' : 'Image credit: '}</strong><a href={artwork.imageCredit.sourcePage}>{artwork.imageCredit.credit}</a> · {artwork.imageCredit.licence}</p>
   </section>
 </Base>
-<script define:vars={{ videoRecords: artwork.videos }}>
-const buttons = document.querySelectorAll('[data-video-lang]');
-buttons.forEach(button => button.addEventListener('click', () => {
-  const lang = button.dataset.videoLang;
-  buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
-  const record = videoRecords?.[lang];
-  const frame = document.querySelector('[data-video-frame]');
-  const link = document.querySelector('[data-video-link]');
-  if (frame && record?.id) { frame.src = `https://www.youtube-nocookie.com/embed/${record.id}`; frame.title = lang === 'zh' ? '中文版视频' : 'English video'; }
-  if (link && record?.url) link.href = record.url;
-}));
+<script define:vars={{ videoRecords: artwork.videos, initialLang: lang }}>
+// Click-to-load facade: no YouTube iframe/request until the visitor clicks.
+// After click, youtube-nocookie embed + IFrame API (loaded then) drive
+// video_start / video_progress (25/50/75) / video_complete events.
+let currentLang = initialLang;
+let player = null;
+let started = false;
+let milestones = new Set();
+const facade = document.querySelector('[data-video-facade]');
+const frameWrap = document.querySelector('.video-frame');
+const link = document.querySelector('[data-video-link]');
+function track(name, extra = {}) { window.ltsTrack?.(name, { video_language: currentLang, ...extra }); }
+function loadPlayer() {
+  const record = videoRecords?.[currentLang];
+  if (!record?.id || !frameWrap) return;
+  frameWrap.innerHTML = '';
+  const holder = document.createElement('div');
+  holder.id = 'lts-yt-player';
+  frameWrap.appendChild(holder);
+  const make = () => {
+    player = new window.YT.Player('lts-yt-player', {
+      host: 'https://www.youtube-nocookie.com',
+      videoId: record.id,
+      playerVars: { autoplay: 1, rel: 0 },
+      events: {
+        onStateChange: (e) => {
+          if (e.data === window.YT.PlayerState.PLAYING && !started) { started = true; track('video_start'); }
+          if (e.data === window.YT.PlayerState.ENDED) track('video_complete', { percent: 100 });
+        },
+      },
+    });
+    setInterval(() => {
+      if (!player?.getDuration || !started) return;
+      const d = player.getDuration(); if (!d) return;
+      const pct = Math.floor((player.getCurrentTime() / d) * 100);
+      for (const m of [25, 50, 75]) if (pct >= m && !milestones.has(m)) { milestones.add(m); track('video_progress', { percent: m }); }
+    }, 1000);
+  };
+  if (window.YT?.Player) make();
+  else {
+    window.onYouTubeIframeAPIReady = make;
+    const s = document.createElement('script');
+    s.src = 'https://www.youtube.com/iframe_api';
+    document.head.appendChild(s);
+  }
+}
+facade?.addEventListener('click', loadPlayer, { once: true });
+document.querySelectorAll('[data-video-lang]').forEach((button) => {
+  button.addEventListener('click', () => {
+    currentLang = button.dataset.videoLang;
+    document.querySelectorAll('[data-video-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+    const record = videoRecords?.[currentLang];
+    if (link && record?.url) link.href = record.url;
+    started = false; milestones = new Set();
+    if (player?.loadVideoById && record?.id) player.loadVideoById(record.id);
+  });
+});
 </script>
+<style>
+  .video-facade{position:relative;width:100%;height:100%;border:0;padding:0;background:#111;cursor:pointer;display:block}
+  .video-facade img{width:100%;height:100%;object-fit:contain;display:block;opacity:.85}
+  .video-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:56px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+  .video-facade-note{position:absolute;left:0;right:0;bottom:12px;color:#fff;font-size:13px;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+  .video-frame #lts-yt-player{width:100%;height:100%}
+</style>

@@ -1,0 +1,91 @@
+---
+import { GA4_MEASUREMENT_ID } from '../config/site';
+const { lang = 'en', pageType = 'page', artworkSlug = '', collection = '' } = Astro.props;
+const zh = lang === 'zh';
+const enabled = Boolean(GA4_MEASUREMENT_ID);
+---
+{enabled && (
+  <div class="consent-banner" data-consent-banner hidden role="region" aria-label={zh ? '数据同意' : 'Data consent'}>
+    <p>{zh
+      ? '我们使用 Google Analytics 了解哪些作品和视频最受欢迎。只有在你同意后才会加载统计代码。'
+      : 'We use Google Analytics to learn which artworks and videos people enjoy. Analytics loads only after you agree.'}
+      {' '}<a href={zh ? '/zh/privacy/' : '/privacy/'}>{zh ? '隐私说明' : 'Privacy'}</a>
+    </p>
+    <div class="consent-actions">
+      <button type="button" data-consent="granted">{zh ? '同意' : 'Accept'}</button>
+      <button type="button" data-consent="denied">{zh ? '拒绝' : 'Decline'}</button>
+    </div>
+  </div>
+)}
+<script define:vars={{ measurementId: GA4_MEASUREMENT_ID, pageLanguage: lang, pageType, artworkSlug, collection }}>
+  // Consent-first GA4: gtag.js is NOT loaded and no event is sent before
+  // explicit consent. No advertising signals / remarketing.
+  const KEY = 'lts-consent-v1';
+  let consent = null;
+  try { consent = localStorage.getItem(KEY); } catch {}
+  let loaded = false;
+  let pageViewSent = false;
+
+  function baseParams(extra = {}) {
+    const p = { page_language: pageLanguage, ...extra };
+    if (artworkSlug) p.artwork_slug = artworkSlug;
+    if (collection) p.collection = collection;
+    return p;
+  }
+  window.ltsTrack = function (name, params = {}) {
+    if (!measurementId || consent !== 'granted' || !loaded || typeof window.gtag !== 'function') return;
+    window.gtag('event', name, baseParams(params));
+  };
+  function sendPageEvents() {
+    if (pageViewSent) return;
+    pageViewSent = true;
+    window.ltsTrack('page_view', { page_location: location.href, page_title: document.title });
+    if (pageType === 'artwork') window.ltsTrack('artwork_view');
+    if (pageType === 'collection') window.ltsTrack('collection_view');
+  }
+  function loadGtag() {
+    if (loaded || !measurementId) return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+      analytics_storage: 'granted',
+    });
+    window.gtag('js', new Date());
+    window.gtag('config', measurementId, {
+      send_page_view: false, // manual page_view below; avoids duplication
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+    s.onload = sendPageEvents;
+    document.head.appendChild(s);
+  }
+  const banner = document.querySelector('[data-consent-banner]');
+  if (measurementId && consent === 'granted') loadGtag();
+  else if (measurementId && consent !== 'denied' && banner) banner.hidden = false;
+  banner?.querySelectorAll('[data-consent]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      consent = btn.dataset.consent;
+      try { localStorage.setItem(KEY, consent); } catch {}
+      banner.hidden = true;
+      if (consent === 'granted') loadGtag();
+    });
+  });
+  document.querySelectorAll('[data-lang-switch]').forEach((a) => {
+    a.addEventListener('click', () => window.ltsTrack('language_switch', { video_language: a.dataset.langSwitch }));
+  });
+  document.querySelectorAll('[data-support-link]').forEach((a) => {
+    a.addEventListener('click', () => window.ltsTrack('support_click', { link_location: a.dataset.supportLink }));
+  });
+</script>
+<style>
+  .consent-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:640px;margin:auto;background:#fffdf8;border:1px solid var(--rule);padding:16px 18px;z-index:50;font-size:14px;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+  .consent-banner p{margin:0 0 12px}
+  .consent-actions{display:flex;gap:10px}
+  .consent-actions button{font:inherit;font-size:13px;padding:8px 16px;border:1px solid var(--ink);background:none;cursor:pointer}
+  .consent-actions button[data-consent=granted]{background:#263c34;color:#fff;border-color:#263c34}
+</style>

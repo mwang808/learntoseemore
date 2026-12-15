@@ -1,0 +1,17 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { PRIVACY_CONTACT } from '../../../config/site';
+---
+<Base lang="zh" title="隐私说明 | LearnToSeeMore" description="LearnToSeeMore 如何处理数据、统计与嵌入视频。" canonical="/zh/privacy/">
+  <section class="page-intro"><div class="eyebrow">隐私</div><h1>隐私说明</h1>
+  <p class="lede">草稿——V6.1 占位结构。最终文案待数据清单审核后确定，未经批准不得发布。</p></section>
+  <section class="section article-copy">
+    <h2>我们是谁</h2><p>[数据控制者身份与联系方式待确认{PRIVACY_CONTACT ? `：${PRIVACY_CONTACT}` : ''}。]</p>
+    <h2>网站统计</h2><p>[Google Analytics 4，同意优先：你同意前不加载任何统计代码；不使用广告信号或再营销。事件与参数将在最终文案中列明。]</p>
+    <h2>Cookie 与本地存储</h2><p>[同意选择保存在你的浏览器本地；统计 Cookie 仅在同意后设置。细节待最终文案。]</p>
+    <h2>嵌入视频</h2><p>[YouTube 视频在你点击播放后才加载（点击加载，youtube-nocookie 域名）；此后 YouTube 可能设置其自身 Cookie。]</p>
+    <h2>支持链接</h2><p>[Ko-fi 支持链接为普通外部链接，适用 Ko-fi 自身的隐私政策。]</p>
+    <h2>你的选择</h2><p>[如何撤回同意／联系我们——待最终文案。]</p>
+    <h2>变更</h2><p>[生效日期与变更通知——待最终文案。]</p>
+  </section>
+</Base>

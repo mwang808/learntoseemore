@@ -5,7 +5,7 @@ import artworks from '../../../data/artworks.json';
 import brand from '../../../data/brand.json';
 const lang = 'zh'; const b = brand[lang].collection;
 ---
-<Base lang={lang} title={b.title} description={b.description} canonical="/zh/louvre-masterpieces/">
+<Base lang={lang} title={b.title} description={b.description} canonical="/zh/louvre-masterpieces/" analytics={{ pageType: 'collection', collection: 'louvre-masterpieces' }}>
   <section class="page-intro"><div class="eyebrow">馆藏系列 01</div><h1>卢浮宫名作</h1><p class="lede">{b.lede}</p><p class="caption">{b.caption}</p></section>
   <section class="section"><div class="art-grid">{artworks.map(artwork => <ArtworkCard artwork={artwork} lang={lang} />)}</div></section>
 </Base>
