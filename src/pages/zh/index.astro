@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArtworkCard from '../../components/ArtworkCard.astro';
+import artworks from '../../data/artworks.json';
+import brand from '../../data/brand.json';
+const lang = 'zh';
+const b = brand[lang].home;
+const featured = ['mona-lisa','winged-victory-of-samothrace','the-lacemaker'].map(s => artworks.find(a => a.slug === s));
+---
+<Base lang={lang} title={b.title} description={b.description} canonical="/zh/">
+  <section class="v5hero"><div><div class="eyebrow">{b.eyebrow}</div><h1>看得更深，<br />发现更多。</h1><p class="lede">{b.lede}</p><a class="v5button" href="/zh/artworks/mona-lisa/">{b.primaryCta}</a></div><figure><img alt="维米尔的花边女工" src="/images/lacemaker.jpg" /><figcaption class="caption">《花边女工》· 约翰内斯·维米尔</figcaption></figure></section>
+  <section class="section"><h2>{b.featuredHeading}</h2><div class="art-grid">{featured.map(artwork => <ArtworkCard artwork={artwork} lang={lang} />)}</div></section>
+  <section class="v5steps">{b.steps.map(s => <div><h3>{s.label}</h3>{s.text}</div>)}</section>
+  <section class="v5collection"><div class="eyebrow">首个内容系列</div><h2>卢浮宫名作</h2><p>{b.collectionCaption}</p><a class="v5button" href="/zh/louvre-masterpieces/">{b.collectionCta}</a></section>
+</Base>

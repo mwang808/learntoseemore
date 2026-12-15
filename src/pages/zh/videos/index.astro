@@ -1,0 +1,11 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ArtworkCard from '../../../components/ArtworkCard.astro';
+import artworks from '../../../data/artworks.json';
+import brand from '../../../data/brand.json';
+const lang = 'zh'; const b = brand[lang].videos;
+---
+<Base lang={lang} title={b.title} description={b.description} canonical="/zh/videos/">
+  <section class="page-intro"><h1>{b.heading}</h1><p class="lede">{b.lede}</p></section>
+  <section class="section"><div class="art-grid">{artworks.map(artwork => <ArtworkCard artwork={artwork} lang={lang} anchor="#watch" />)}</div></section>
+</Base>

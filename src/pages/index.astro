@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import ArtworkCard from '../components/ArtworkCard.astro';
+import artworks from '../data/artworks.json';
+import brand from '../data/brand.json';
+const lang = 'en';
+const b = brand[lang].home;
+const featured = ['mona-lisa','winged-victory-of-samothrace','the-lacemaker'].map(s => artworks.find(a => a.slug === s));
+---
+<Base lang={lang} title={b.title} description={b.description} canonical="/">
+  <section class="v5hero"><div><div class="eyebrow">{b.eyebrow}</div><h1>Look deeper.<br />See more.</h1><p class="lede">{b.lede}</p><a class="v5button" href="/artworks/mona-lisa/">{b.primaryCta}</a></div><figure><img alt="The Lacemaker by Vermeer" src="/images/lacemaker.jpg" /><figcaption class="caption">The Lacemaker · Johannes Vermeer</figcaption></figure></section>
+  <section class="section"><h2>{b.featuredHeading}</h2><div class="art-grid">{featured.map(artwork => <ArtworkCard artwork={artwork} lang={lang} />)}</div></section>
+  <section class="v5steps">{b.steps.map(s => <div><h3>{s.label}</h3>{s.text}</div>)}</section>
+  <section class="v5collection"><div class="eyebrow">Our first collection</div><h2>Louvre Masterpieces</h2><p>{b.collectionCaption}</p><a class="v5button" href="/louvre-masterpieces/">{b.collectionCta}</a></section>
+</Base>

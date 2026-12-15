@@ -1,0 +1,4129 @@
+[
+  {
+    "id": "sardanapalus",
+    "slug": "the-death-of-sardanapalus",
+    "status": "published",
+    "title": {
+      "en": "The Death of Sardanapalus",
+      "zh": "萨达那帕勒之死"
+    },
+    "artist": {
+      "en": "Eugène Delacroix",
+      "zh": "欧仁·德拉克洛瓦"
+    },
+    "date": {
+      "en": "1827",
+      "zh": "1827年"
+    },
+    "hook": {
+      "en": "Everything moves except the king.",
+      "zh": "四周天翻地覆，唯独国王一动不动。"
+    },
+    "alt": {
+      "en": "Delacroix's Death of Sardanapalus, the king reclining above a scene of destruction",
+      "zh": "德拉克洛瓦《萨达那帕勒之死》，国王斜靠着观看周围的毁灭"
+    },
+    "image": "/images/sardanapalus.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Eugène Delacroix, via Wikimedia Commons",
+      "licence": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMort_de_Sardanapale_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2346.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "videos": {
+      "en": {
+        "id": "tKK0WpzFwYg",
+        "url": "https://www.youtube.com/watch?v=tKK0WpzFwYg",
+        "duration": "1:39",
+        "title": "Learn to See More: The Death of Sardanapalus"
+      },
+      "zh": {
+        "id": "OrKUSIIwteQ",
+        "url": "https://www.youtube.com/watch?v=OrKUSIIwteQ",
+        "duration": "1:49",
+        "title": "游客看卢浮宫: 萨达那帕勒之死"
+      }
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Delacroix painted this vast canvas in 1827. The subject is the legendary Assyrian ruler Sardanapalus, a figure who also appears in a play by Byron. Delacroix envisions the destruction of a court: bodies, textiles and treasures spill through the foreground while the king remains above them, reclining.",
+          "The Louvre records that the painting was exhibited at the Salon in 1828 and entered the museum in 1921. Its visual shock comes from the way it makes order and disorder coexist: the king stays easy to find, but the eye can scarcely rest on any one detail for long."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The white robe",
+            "text": "Find the pale figure in the upper left. His supported head and still pose set him apart from the figures below."
+          },
+          {
+            "title": "The diagonal bed",
+            "text": "Follow the edge of the bed from the upper left toward the center. Then trace a figure whose pose cuts across that slant."
+          },
+          {
+            "title": "Red against gold",
+            "text": "Look at bright highlights in the foreground beside the broad red bedcover. The small points of gold draw the eye down into the scene."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Eugène Delacroix",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1827",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "392 × 496 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon, Level 1, Room 700",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Begin with the reclining king and follow the red bed into the foreground.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065757",
+            "title": "Louvre Collections: The Death of Sardanapalus"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "德拉克洛瓦在1827年画下这幅巨作。主角是传说中的亚述国王萨达那帕勒，他也出现在拜伦的诗剧里。画家想象了一座正在毁灭的宫廷：人物、织物和财宝挤进画面前方，国王却仍斜卧在高处。",
+          "卢浮宫记录，这件作品于1828年在沙龙展出，1921年入藏。画面的冲击并不只来自所画的事件，也来自笔下秩序与混乱的并置：国王一眼就能找到，周围的细节却让视线一刻难停。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "白袍与静止",
+            "text": "从左上方找到身着浅色衣袍的国王。他支着头，安静的姿态与床榻下方的人群形成反差。"
+          },
+          {
+            "title": "斜放的床榻",
+            "text": "沿着床沿从左上向中央看，再找一个横过这条斜线的人物。交错的方向让画面显得不稳。"
+          },
+          {
+            "title": "红色里的金光",
+            "text": "在大片红色床罩之外找前景的金色亮点。它们虽小，却不断把目光拉向画面下方。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "欧仁·德拉克洛瓦",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1827年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "392 × 496厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆1层700号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先找到斜卧的国王，再顺着红色床榻看到画面前方。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065757",
+            "title": "Louvre Collections: The Death of Sardanapalus"
+          }
+        ]
+      }
+    },
+    "related": [
+      "liberty",
+      "coronation",
+      "odalisque"
+    ],
+    "episode": 23,
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/death-of-sardanapalus.txt",
+        "zh": "scripts-final/cn/death-of-sardanapalus.txt"
+      },
+      "notes": [
+        "Describe Sardanapalus as legendary, not a securely identified historical last king. Distinguish painting date from Salon exhibition."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "odalisque",
+    "slug": "la-grande-odalisque",
+    "episode": 22,
+    "title": {
+      "en": "La Grande Odalisque",
+      "zh": "大宫女"
+    },
+    "artist": {
+      "en": "Jean-Auguste-Dominique Ingres",
+      "zh": "让-奥古斯特-多米尼克·安格尔"
+    },
+    "date": {
+      "en": "1814",
+      "zh": "1814年"
+    },
+    "hook": {
+      "en": "Follow the curve that made so many viewers stop.",
+      "zh": "沿着那条让人停下脚步的曲线看。"
+    },
+    "alt": {
+      "en": "Ingres painting of a reclining nude woman seen from behind on blue cushions.",
+      "zh": "安格尔的油画：一位裸体女子背对观众侧卧在蓝色靠垫上。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Ingres completed La Grande Odalisque in 1814 for Caroline Murat, Queen of Naples. The reclining figure turns her head toward us without turning the rest of her body. The resulting silhouette is deliberately stylized in appearance, especially where the length of the back sets the rhythm of the composition.",
+          "The textiles, feather fan and other accessories create an imagined harem setting. They show how Ingres assembled an image for a European audience, not how any identifiable room looked. The careful rendering of surfaces makes the invented space feel tangible."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The back’s contour",
+            "text": "Trace the unbroken contour from shoulder toward hip. Its sweep sets the pace for the rest of the picture."
+          },
+          {
+            "title": "The glance over the shoulder",
+            "text": "Compare the direction of the face with the direction of the torso. The figure addresses the viewer without giving up the compositional curve."
+          },
+          {
+            "title": "Three surfaces",
+            "text": "Compare the fine feathers of the fan with the blue fabric and the smooth highlights of the bedding. Notice how each material catches light differently."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Jean-Auguste-Dominique Ingres",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1814",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "91 × 162 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon, Level 1, Room 702",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Trace the painted silhouette before looking at the fabrics and fan.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065566",
+            "title": "Louvre Collections: La Grande Odalisque"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "1814年，安格尔为那不勒斯王后卡罗琳·缪拉完成《大宫女》。画中人背向观众，只把头转回来。肩部到髋部的线条拉得很长，为整幅画定下了节奏。",
+          "织物、羽扇和其他陈设构成一间想象中的内室。它们反映的是安格尔如何为欧洲观众营造这一场景，不能当作某处真实房间的记录。画家把不同物件的质感画得极细，想象中的空间于是有了可触摸的感觉。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "背部的轮廓",
+            "text": "从肩部顺着外缘往髋部看。很长一段几乎不断开的曲线，把视线一路带过去。"
+          },
+          {
+            "title": "回眸的方向",
+            "text": "比较脸的朝向与身体的朝向。眼神转向观众，身体却保住了那条长长的弧线。"
+          },
+          {
+            "title": "三种触感",
+            "text": "把羽扇的细丝、蓝布的褶皱和床褥上平滑的亮处放在一起看。光落在三种材质上的样子并不相同。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "让-奥古斯特-多米尼克·安格尔",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1814年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "91 × 162厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆1层702号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先看人物的轮廓，再去比较织物和羽扇。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065566",
+            "title": "Louvre Collections: La Grande Odalisque"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "N8jmGS_sDnQ",
+        "url": "https://www.youtube.com/watch?v=N8jmGS_sDnQ",
+        "duration": "1:59",
+        "title": "Learn to See More: Grande Odalisque"
+      },
+      "zh": {
+        "id": "FlXOJUjrVDI",
+        "url": "https://www.youtube.com/watch?v=FlXOJUjrVDI",
+        "duration": "1:55",
+        "title": "游客看卢浮宫: 大宫女"
+      }
+    },
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Jean-Auguste-Dominique Ingres, via Wikimedia Commons",
+      "licence": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3AJean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "related": [
+      "sardanapalus",
+      "murat"
+    ],
+    "image": "/images/odalisque.jpg",
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/grande-odalisque.txt",
+        "zh": "scripts-final/cn/grande-odalisque.txt"
+      },
+      "notes": [
+        "Omit exact vertebra count and factual claims about anatomical intent or actual harem interiors."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "murat",
+    "slug": "equestrian-portrait-of-joachim-murat",
+    "episode": 21,
+    "title": {
+      "en": "Equestrian Portrait of Joachim Murat",
+      "zh": "那不勒斯国王若阿尚·缪拉的马术肖像"
+    },
+    "artist": {
+      "en": "Antoine-Jean Gros",
+      "zh": "安托万-让·格罗"
+    },
+    "date": {
+      "en": "1808–1812",
+      "zh": "1808–1812年"
+    },
+    "hook": {
+      "en": "What makes this rider look so firmly in command?",
+      "zh": "马在动，为什么骑在上面的人看起来这么稳？"
+    },
+    "alt": {
+      "en": "Large portrait of Murat in uniform on a rearing horse before Vesuvius.",
+      "zh": "缪拉身着军装骑在扬蹄的马上，背景是维苏威火山的大型肖像画。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Antoine-Jean Gros painted Joachim Murat as King of Naples, mounted on a chestnut horse against a coastal landscape. The portrait was exhibited at the Paris Salon in 1812. At nearly three and a half metres tall, it made the king’s presence hard to ignore.",
+          "What gives the portrait its force is the contrast between the horse’s movement and the rider’s steady bearing. The embroidered costume, feathered headwear and tiger-skin saddlecloth make the spectacle as important as the likeness."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Horse and rider",
+            "text": "Compare the horse’s lifted forelegs with Murat’s upright torso. One sets the pose in motion; the other seems to hold it in place."
+          },
+          {
+            "title": "Tiger-skin saddlecloth",
+            "text": "Look below the rider for the striped hide. Its bold pattern is easy to distinguish from the fine work on his clothes."
+          },
+          {
+            "title": "Smoke in the distance",
+            "text": "Find the smoking volcano on the right. The distant coastline gives this public portrait a setting beyond the figure and horse."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Antoine-Jean Gros",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1808–1812",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "343 × 280 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon, Level 1, Room 700 (Salle Mollien)",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Watch how the horse, costume and coastline each tell a different part of the story.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010064361",
+            "title": "Louvre Collections: Equestrian Portrait of Joachim Murat (RF 1973 29)"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "安托万-让·格罗把那不勒斯国王若阿尚·缪拉画成一名骑手：栗色马扬起前蹄，身后是海岸。这幅近三米半高的肖像曾在1812年的巴黎沙龙展出，观众很难不注意到它。",
+          "整幅画的张力来自一动一静：马的动作越明显，骑手的姿态就越显沉稳。刺绣、羽饰和虎皮鞍毯争相抓住眼睛，也让肖像有了公开亮相的排场。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "坐骑与骑手",
+            "text": "比较马抬起的前蹄和缪拉挺直的上身。视线刚被马的动作带起来，又被骑手稳稳接住。"
+          },
+          {
+            "title": "虎皮鞍毯",
+            "text": "在骑手身下找一找醒目的虎纹，再对照衣服上的细密刺绣。两种纹样会让眼睛用不同的速度去看。"
+          },
+          {
+            "title": "远处的烟",
+            "text": "留意画面右边的火山和烟。海岸线把视线拉出华丽的近景，让肖像不只停在一人一马身上。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "安托万-让·格罗",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1808–1812年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "343 × 280厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆1层700号展厅（莫利安厅）",
+            "verification": "verified"
+          }
+        ],
+        "watch": "看短片时，留意坐骑、华服和海岸分别交代了什么。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010064361",
+            "title": "Louvre Collections: Equestrian Portrait of Joachim Murat (RF 1973 29)"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "ByYGjFBK82Y",
+        "url": "https://www.youtube.com/watch?v=ByYGjFBK82Y",
+        "duration": "1:50",
+        "title": "Learn to See More: The Equestrian Portrait of Joachim Murat, King of Naples"
+      },
+      "zh": {
+        "id": "a2gxb3Mm4e8",
+        "url": "https://www.youtube.com/watch?v=a2gxb3Mm4e8",
+        "duration": "1:42",
+        "title": "游客看卢浮宫: 那不勒斯国王若阿尚·缪拉的马术肖像"
+      }
+    },
+    "image": "/images/murat.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Antoine-Jean Gros, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Equestrian_portrait_of_Joachim_Murat.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Equestrian_portrait_of_Joachim_Murat.jpg/1280px-Equestrian_portrait_of_Joachim_Murat.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "odalisque",
+      "slaves"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/murat.txt",
+        "zh": "scripts-final/cn/murat.txt"
+      },
+      "notes": [
+        "Used the catalogue date range, not the script’s approximate commission date. Retained the volcano without naming it Vesuvius and did not treat the tiger skin as evidence of the Egyptian campaign."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "slaves",
+    "slug": "rebellious-slave-and-dying-slave",
+    "episode": 20,
+    "title": {
+      "en": "Rebellious Slave and Dying Slave",
+      "zh": "抗争的奴隶与垂死的奴隶"
+    },
+    "artist": {
+      "en": "Michelangelo",
+      "zh": "米开朗琪罗"
+    },
+    "date": {
+      "en": "1513–1515",
+      "zh": "1513–1515年"
+    },
+    "hook": {
+      "en": "Two figures in the same stone, one twisting and the other yielding.",
+      "zh": "同样是大理石，一尊在扭转，一尊却像在慢慢放松。"
+    },
+    "alt": {
+      "en": "Two marble statues of bound young men, one twisting, one slumping.",
+      "zh": "两尊被缚青年男子的大理石雕像，一尊扭动挣扎，一尊垂首松弛。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Michelangelo carved these two marble figures for a design of Pope Julius II’s tomb. Made in Rome between 1513 and 1515, neither sculpture was included in the tomb as completed in 1545. In the Louvre they are known as the Rebellious Slave and the Dying Slave.",
+          "The pair shows how much a change in posture can convey. In one, the shoulders and hips appear to turn against each other; in the other, the bent arm and tilted head set up a slower curve. Those two lines give the marble figures very different rhythms."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The Rebellious Slave’s chest",
+            "text": "Compare the direction of the chest with the direction of the hips. From the side the twist becomes easier to see."
+          },
+          {
+            "title": "The Dying Slave’s raised arm",
+            "text": "Follow the elbow down toward the tilted head and shoulder. Unlike the abrupt turns of the other figure, these forms lead into one another."
+          },
+          {
+            "title": "Stone at the back",
+            "text": "Look for the small monkey behind the Dying Slave, low beside the leg. It is much easier to miss in a straight-on view."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Michelangelo",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1513–1515",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Marble",
+            "verification": "verified"
+          },
+          {
+            "label": "Height",
+            "value": "Rebellious Slave: 215 cm; Dying Slave: 227.7 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon, Room 403 (Michelangelo Gallery)",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Instead of comparing the faces first, compare the shoulders and hips.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010091871",
+            "title": "Louvre Collections: Rebellious Slave (MR 1589)"
+          },
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010091872",
+            "title": "Louvre Collections: Dying Slave (MR 1590)"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "米开朗琪罗为教皇尤利乌斯二世的陵墓方案雕刻了这两尊像。米开朗琪罗于1513至1515年间在罗马雕刻它们，最终都没有进入1545年落成的陵墓。卢浮宫分别称它们为《抗争的奴隶》和《垂死的奴隶》。",
+          "两尊像并置时，姿态的差别更容易看出来。一尊的肩与胯仿佛各自朝不同方向用力；另一尊弯曲的手臂和偏向一侧的头，连成较舒缓的弧线。一紧一缓，两块大理石有了不同的节奏。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "《抗争的奴隶》的胸廓",
+            "text": "比较胸口朝向和胯部朝向。从侧面看，身体的扭转更清楚。"
+          },
+          {
+            "title": "《垂死的奴隶》抬起的手臂",
+            "text": "沿着手肘往下看，视线会接到倾斜的头和肩。几处轮廓彼此衔接，不像另一尊那样转折鲜明。"
+          },
+          {
+            "title": "背后的石块",
+            "text": "在《垂死的奴隶》身后、腿旁较低的地方找一只小猴子。只看正面，很容易错过这个细节。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "米开朗琪罗",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1513–1515年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "大理石",
+            "verification": "verified"
+          },
+          {
+            "label": "高度",
+            "value": "《抗争的奴隶》215厘米；《垂死的奴隶》227.7厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆403号展厅（米开朗琪罗雕塑厅）",
+            "verification": "verified"
+          }
+        ],
+        "watch": "不妨先不看脸，跟着短片比较两尊雕像的肩与胯。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010091871",
+            "title": "Louvre Collections: Rebellious Slave (MR 1589)"
+          },
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010091872",
+            "title": "Louvre Collections: Dying Slave (MR 1590)"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "Py38efWnw-g",
+        "url": "https://www.youtube.com/watch?v=Py38efWnw-g",
+        "duration": "2:00",
+        "title": "Learn to See More: the Slaves"
+      },
+      "zh": {
+        "id": "471u2f9XYnI",
+        "url": "https://www.youtube.com/watch?v=471u2f9XYnI",
+        "duration": "1:49",
+        "title": "游客看卢浮宫: 《抗争的奴隶》与《垂死的奴隶》"
+      }
+    },
+    "image": "/images/slaves.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Wilfredo Rafael Rodriguez Hernandez (Wilfredor), via Wikimedia Commons",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dying_slave_Louvre_MR_1590,_Louvre.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Dying_slave_Louvre_MR_1590%2C_Louvre.jpg/1280px-Dying_slave_Louvre_MR_1590%2C_Louvre.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "murat",
+      "sabine-women"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/slaves.txt",
+        "zh": "scripts-final/cn/slaves.txt"
+      },
+      "notes": [
+        "Used the Louvre’s shared date range and measurements. Omitted the script’s causal claim that removal from the tomb project explains the state of finish, and avoided assuming a prescribed modern viewing position."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "sabine-women",
+    "slug": "the-sabine-women",
+    "episode": 19,
+    "title": {
+      "en": "The Sabine Women",
+      "zh": "萨宾妇女"
+    },
+    "artist": {
+      "en": "Jacques-Louis David",
+      "zh": "雅克-路易·大卫"
+    },
+    "date": {
+      "en": "1799",
+      "zh": "1799年"
+    },
+    "hook": {
+      "en": "The strongest gesture in this battle is a pair of open arms.",
+      "zh": "战场上最有分量的动作，是一个人张开双臂。"
+    },
+    "alt": {
+      "en": "David painting of women and children between Roman and Sabine soldiers.",
+      "zh": "大卫的油画：妇女和孩子站在罗马与萨宾士兵之间。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Jacques-Louis David depicts a later moment in the Roman legend also painted by Poussin. After the abduction of the Sabine women has led to war, Hersilia steps between Romulus and Tatius as the women try to stop the fighting.",
+          "David completed the picture in 1799. He fills the background with the signs of battle but leaves the center to a woman in white, arms open to both sides. Here the most consequential action is an attempt to make everyone else stop."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Hersilia’s arms",
+            "text": "Look at the almost horizontal line across her bright figure. It interrupts the movement between the two men."
+          },
+          {
+            "title": "Children at ground level",
+            "text": "Look lower, where the kneeling women and children gather. Their position changes what the space between the rivals is for."
+          },
+          {
+            "title": "Spearpoints in the distance",
+            "text": "Let your eye travel up through the tightly packed silhouettes. Then return to the clarity of Hersilia’s gesture in the foreground."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Jacques-Louis David",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1799",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "385 × 522 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon, Level 1, Room 702 (Salle Daru)",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Watch for the way Hersilia changes the direction of the entire picture.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065426",
+            "title": "Louvre Collections: The Sabine Women (INV 3691)"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "大卫选的是同一段罗马传说里比普桑更晚的一幕：强掳萨宾妇女引发战争，而赫西莉亚走到罗慕路斯和塔提乌斯之间。其他萨宾妇女也加入她，试图阻止战斗。",
+          "大卫在1799年完成了这幅画。背景到处是交战的迹象，画面的正中央却让给了一位张开双臂的白衣女子。这场面里最能改变局势的动作，是请所有人停下来。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "赫西莉亚的双臂",
+            "text": "白衣前几乎水平展开的双臂，截住了两名男子之间的对峙。试着沿着这条横线看过去。"
+          },
+          {
+            "title": "低处的孩子",
+            "text": "视线往下移，看跪地的妇女和孩子。原本留在对手之间的空地，现在成了他们要保护的人所在的地方。"
+          },
+          {
+            "title": "背景里的矛尖",
+            "text": "把视线移向远处密集的剪影，再回来看前景。背景越拥挤，赫西莉亚的动作就越醒目。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "雅克-路易·大卫",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1799年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "385 × 522厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆1层702号展厅（达鲁厅）",
+            "verification": "verified"
+          }
+        ],
+        "watch": "看短片时，留意赫西莉亚的动作怎样改变了整幅画的走向。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065426",
+            "title": "Louvre Collections: The Sabine Women (INV 3691)"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "Qpv2scwg2Rk",
+        "url": "https://www.youtube.com/watch?v=Qpv2scwg2Rk",
+        "duration": "1:37",
+        "title": "Learn to See More: The Sabine Women"
+      },
+      "zh": {
+        "id": "SGts_rohkAA",
+        "url": "https://www.youtube.com/watch?v=SGts_rohkAA",
+        "duration": "1:32",
+        "title": "游客看卢浮宫：萨宾妇女"
+      }
+    },
+    "image": "/images/sabine-women.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Jacques-Louis David, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_(Louvre_INV_3691).jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Intervention_of_the_Sabine_Women_-_David_%28Louvre_INV_3691%29.jpg/1280px-The_Intervention_of_the_Sabine_Women_-_David_%28Louvre_INV_3691%29.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "slaves",
+      "rape-sabine"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/sabine-women.txt",
+        "zh": "scripts-final/cn/sabine-women.txt"
+      },
+      "notes": [
+        "Did not repeat the script’s exact three-year interval or claim that Hersilia was Tatius’s daughter. Presented Poussin as a companion in subject, not a formal first installment."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "rape-sabine",
+    "slug": "the-rape-of-the-sabine-women",
+    "episode": 18,
+    "title": {
+      "en": "The Rape of the Sabine Women",
+      "zh": "强掳萨宾妇女"
+    },
+    "artist": {
+      "en": "Nicolas Poussin",
+      "zh": "尼古拉·普桑"
+    },
+    "date": {
+      "en": "c. 1637–1638 (Louvre catalogue)",
+      "zh": "约1637–1638年（卢浮宫馆藏目录）"
+    },
+    "hook": {
+      "en": "A wave of red cloth sets an orderly square in motion.",
+      "zh": "一角红袍扬起，原本井然的广场骤然乱了起来。"
+    },
+    "alt": {
+      "en": "Poussin painting of men carrying off women in a Roman square.",
+      "zh": "普桑的油画：男子在罗马广场上掳走妇女。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Nicolas Poussin depicts a Roman founding legend: Romulus invites the neighboring Sabines to a festival, then signals for the Romans to abduct the women. Poussin painted the subject twice. This is the Louvre canvas; the other is in New York at The Metropolitan Museum of Art.",
+          "The buildings promise order, but the bodies crossing the square undo it. The viewpoint allows you to see the person giving the signal and the people at its receiving end at the same time."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Red cloak",
+            "text": "Find the raised figure at the left. The folds and broad gesture make Romulus’s signal visible from across the composition."
+          },
+          {
+            "title": "The crowd",
+            "text": "Follow a line from a struggling figure’s arm to the body pulling in a different direction. The tangle is built from these opposed gestures."
+          },
+          {
+            "title": "The open square",
+            "text": "Follow the building on the right toward the distance. Its steady lines make the sharply angled figures in front of it feel all the more unsettled."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Nicolas Poussin",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "c. 1637–1638 (Louvre catalogue)",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "159 × 206 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Richelieu, Level 2, Room 825",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Start with Romulus at the left, then follow the scene into the square.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062438",
+            "title": "Louvre Collections: The Abduction of the Sabine Women (INV 7290)"
+          },
+          {
+            "url": "https://www.metmuseum.org/art/collection/search/437329",
+            "title": "The Met: The Abduction of the Sabine Women (46.16)"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "尼古拉·普桑画的是古罗马建城传说：罗慕路斯邀请邻近的萨宾人来参加庆典，又发出信号，让罗马人强掳萨宾妇女。普桑画过两个版本；这一幅在卢浮宫，另一幅在纽约大都会艺术博物馆。",
+          "建筑的线条井然有序，广场上交错的人却不断打破这种秩序。从这个角度看过去，我们既能看到发出信号的人，也能看到其他人怎样被卷入这一刻。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "左侧的红袍",
+            "text": "在高处找到罗慕路斯。抬手的幅度和成片的红色，让这个动作隔着整幅画也清楚可见。"
+          },
+          {
+            "title": "彼此拉扯的身体",
+            "text": "沿着一只挣扎的手臂看下去，再找一个朝相反方向扭转的人。混乱就来自这些互不相让的姿势。"
+          },
+          {
+            "title": "右侧的建筑",
+            "text": "沿建筑的边线把视线移向远处，再看前景倾斜的人体。背景越稳定，前景就越显得动荡。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "尼古拉·普桑",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "约1637–1638年（卢浮宫馆藏目录）",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "159 × 206厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "黎塞留馆2层825号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先看左边高处的罗慕路斯，再随短片把视线移到广场上。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062438",
+            "title": "Louvre Collections: The Abduction of the Sabine Women (INV 7290)"
+          },
+          {
+            "url": "https://www.metmuseum.org/art/collection/search/437329",
+            "title": "The Met: The Abduction of the Sabine Women (46.16)"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "7Pq2xYgUJr4",
+        "url": "https://www.youtube.com/watch?v=7Pq2xYgUJr4",
+        "duration": "1:47",
+        "title": "Learn to See More：The Rape of the Sabine Women"
+      },
+      "zh": {
+        "id": "FPa09pI3L4E",
+        "url": "https://www.youtube.com/watch?v=FPa09pI3L4E",
+        "duration": "1:44",
+        "title": "游客看卢浮宫: 强掳萨宾妇女"
+      }
+    },
+    "image": "/images/rape-sabine.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Nicolas Poussin; photo Shonagon, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_;_MR_2335.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_%3B_MR_2335.jpg/1280px-L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_%3B_MR_2335.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "sabine-women",
+      "anne-of-cleves"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/rape-of-sabine-women.txt",
+        "zh": "scripts-final/cn/rape-of-sabine-women.txt"
+      },
+      "notes": [
+        "Used “abduction” in prose to make the subject clear; preserved stable page slug. Avoided asserting a fixed order or exact interval between versions given catalogue discussion."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "anne-of-cleves",
+    "slug": "portrait-of-anne-of-cleves",
+    "episode": 17,
+    "title": {
+      "en": "Portrait of Anne of Cleves",
+      "zh": "克里维斯的安妮肖像"
+    },
+    "artist": {
+      "en": "Hans Holbein the Younger",
+      "zh": "小汉斯·霍尔拜因"
+    },
+    "date": {
+      "en": "1539",
+      "zh": "1539年"
+    },
+    "hook": {
+      "en": "A royal marriage began with a painted likeness.",
+      "zh": "一幅肖像，牵起一桩王室婚事。"
+    },
+    "alt": {
+      "en": "Holbein portrait of Anne of Cleves in red dress with gold jewellery.",
+      "zh": "荷尔拜因的肖像：安妮身穿红裙，佩戴金饰。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "In 1539, Henry VIII sent his court painter Hans Holbein to portray Anne of Cleves and her sister Amalia while he was considering a new marriage. Anne faces us squarely, but the portrait offers more than a likeness: specific details of her dress evoke the marriage for which the image was made.",
+          "Old varnish had darkened and yellowed the painting. The Louvre decided to have it restored in 2021; treatment made the blue background and the subtleties of Holbein’s color easier to see. Against that clear blue, the smallest ornament can compete with the sitter’s steady gaze."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Frontal gaze",
+            "text": "Follow the center line from the eyes to the folded hands. Their measured alignment gives the portrait its composure."
+          },
+          {
+            "title": "Brooch",
+            "text": "Look for two small figures facing each other on the right of the headdress. Their paired arrangement alludes to betrothal."
+          },
+          {
+            "title": "Headband",
+            "text": "Find the lettering A BON FINE above the eyebrows. The Louvre identifies it as a motto often seen on bridal dress in double portraits."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Hans Holbein the Younger",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1539",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on vellum mounted on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "65 × 48 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Richelieu, Level 2, Room 809",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Start with Anne’s eyes, then follow the ornament across her forehead.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062615",
+            "title": "Louvre Collections: Portrait of Anne of Cleves"
+          },
+          {
+            "url": "https://www.louvre.fr/en/portrait-of-anne-of-cleves-by-hans-holbein-le-younger",
+            "title": "Louvre: Portrait of Anne of Cleves and its restoration"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "1539年，英王亨利八世考虑再婚，派宫廷画家霍尔拜因为克里维斯的安妮和她的妹妹阿玛利亚画像。画中的安妮正面端坐，但这不仅是一张供人辨认相貌的肖像：衣饰上的小装饰，也指向这幅画所牵涉的婚事。",
+          "多年积累的清漆曾让画面变暗发黄。卢浮宫于2021年决定修复这件作品，修复后，明亮的蓝色背景重新衬出衣饰和面容。背景一静下来，再小的珠宝也能把视线从安妮的眼睛引开。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "正面的凝视",
+            "text": "沿着双眼之间的中线往下看，直到交叠的双手。人物各处的安排井然有序，姿态因此显得格外沉稳。"
+          },
+          {
+            "title": "头饰上的别针",
+            "text": "在头饰右边找两个相对的小人。这对人物呼应了订婚的主题。"
+          },
+          {
+            "title": "额前的格言",
+            "text": "眉毛上方的发带写着 A BON FINE。卢浮宫指出，这句格言常见于双人肖像里的新娘服装。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "小汉斯·霍尔拜因",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1539年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "油彩绘于犊皮纸，裱于画布",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "65 × 48厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "黎塞留馆2层809号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先看安妮的眼睛，再顺着头饰去找额前的字。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062615",
+            "title": "Louvre Collections: Portrait of Anne of Cleves"
+          },
+          {
+            "url": "https://www.louvre.fr/en/portrait-of-anne-of-cleves-by-hans-holbein-le-younger",
+            "title": "Louvre: Portrait of Anne of Cleves and its restoration"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "TOs7fPIQteQ",
+        "url": "https://www.youtube.com/watch?v=TOs7fPIQteQ",
+        "duration": "1:54",
+        "title": "Learn to See More：Portrait of Anne of Cleves"
+      },
+      "zh": {
+        "id": "6f6UkmCk_wY",
+        "url": "https://www.youtube.com/watch?v=6f6UkmCk_wY",
+        "duration": "1:56",
+        "title": "游客看卢浮宫: 克里维斯的安妮肖像"
+      }
+    },
+    "image": "/images/anne-of-cleves.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Hans Holbein the Younger; photo Shonagon, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anne_de_Cl%C3%A8ves_-_Hans_Holbein_le_Jeune_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1348_;_MR_756_-_version_2.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Anne_de_Cl%C3%A8ves_-_Hans_Holbein_le_Jeune_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1348_%3B_MR_756_-_version_2.jpg/1280px-Anne_de_Cl%C3%A8ves_-_Hans_Holbein_le_Jeune_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1348_%3B_MR_756_-_version_2.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "rape-sabine",
+      "hammurabi"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/anne-of-cleves.txt",
+        "zh": "scripts-final/cn/anne-of-cleves.txt"
+      },
+      "notes": [
+        "Distinguish the 2021 restoration decision from the date of completed treatment."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "hammurabi",
+    "slug": "code-of-hammurabi",
+    "episode": 16,
+    "title": {
+      "en": "Code of Hammurabi",
+      "zh": "汉谟拉比法典"
+    },
+    "artist": {
+      "en": "Reign of Hammurabi, 1792–1750 BCE (Louvre chronology)",
+      "zh": "汉谟拉比在位时期，公元前1792至前1750年（卢浮宫编年）"
+    },
+    "date": {
+      "en": "",
+      "zh": ""
+    },
+    "hook": {
+      "en": "A king and a god stand above a whole world of written law.",
+      "zh": "一块黑色石碑，怎样把古巴比伦的法律刻成一座纪念碑？"
+    },
+    "alt": {
+      "en": "Tall black basalt stele covered in cuneiform writing with a relief at the top.",
+      "zh": "高大的黑色玄武岩石碑，刻满楔形文字，顶部有浮雕。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "This basalt stele brings writing and sculpture together in a monument to justice under Hammurabi, king of Babylon. Its cuneiform text presents legal cases on subjects such as property and family life. The cases make a remarkable record of the disputes and obligations that mattered in an ancient society.",
+          "Above the text, Hammurabi stands before Shamash, the sun god associated with justice. The relief frames the legal collection as an expression of royal authority with divine sanction. That claim to order sits alongside distinctions of social rank that shaped the penalties set out below."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Two figures, two roles",
+            "text": "The god sits while the king stands. Follow their facing profiles and the gesture that connects them."
+          },
+          {
+            "title": "From figures to signs",
+            "text": "Start with the broad silhouettes of the relief and move down to the repeated wedges of the inscription. Up close, the dark stone becomes a surface for reading."
+          },
+          {
+            "title": "The size of a decree",
+            "text": "At more than two metres high, the stele makes its text monumental. Compare the smallness of each sign with the total space devoted to writing."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Date",
+            "value": "Reign of Hammurabi, 1792–1750 BCE (Louvre chronology)",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Basalt",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "225 × 79 × 47 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Richelieu Wing, Room 227",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Follow the shift from carved figures to cuneiform.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010174436",
+            "title": "Code de Hammurabi | Louvre Collections"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "这块玄武岩石碑把雕塑和文字放在一起，呈现古巴比伦国王汉谟拉比治下的司法秩序。碑文以一条条案例讨论财产、家庭等问题，让我们看到当时的人如何理解纠纷和责任。",
+          "碑顶的汉谟拉比站在太阳神沙玛什面前。沙玛什也掌管正义，浮雕借两者的相会，为下方的法律文字赋予宗教意义。碑文所体现的秩序并不等同于今天的平等观念：社会身份不同，适用的处罚也可能不同。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "一坐一立",
+            "text": "神坐着，国王站着。注意两张相对的侧脸，以及连接两人的手势。"
+          },
+          {
+            "title": "从形象到文字",
+            "text": "先看宽大的浮雕轮廓，再沿着石面往下看。密集排列的楔形刻痕，让同一块石头有了另一种阅读方式。"
+          },
+          {
+            "title": "小字与高碑",
+            "text": "石碑超过两米高，单个刻痕却很小。把一条刻痕和整片文字区对照，就能感受到碑文的规模。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "年代",
+            "value": "汉谟拉比在位时期，公元前1792至前1750年（卢浮宫编年）",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "玄武岩",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "225 × 79 × 47 厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "黎塞留馆227号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "从上方的人物浮雕看起，再把目光移向下方的楔形文字。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010174436",
+            "title": "Code de Hammurabi | Louvre Collections"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "4UjlQYHiYUk",
+        "url": "https://www.youtube.com/watch?v=4UjlQYHiYUk",
+        "duration": "2:00",
+        "title": "Learn to See More: Code of Hammurabi"
+      },
+      "zh": {
+        "id": "PDVTJuGNvvY",
+        "url": "https://www.youtube.com/watch?v=PDVTJuGNvvY",
+        "duration": "1:55",
+        "title": "游客看卢浮宫： 汉谟拉比法典"
+      }
+    },
+    "image": "/images/hammurabi.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Mbzt, via Wikimedia Commons",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "anne-of-cleves",
+      "sphinx"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/hammurabi.txt",
+        "zh": "scripts-final/cn/hammurabi.txt"
+      },
+      "notes": [
+        "Used the Louvre’s reign date rather than an exact production year; avoided calling the text the first code, treating it as court transcripts, or reading the exchange of emblems literally."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "sphinx",
+    "slug": "great-sphinx-of-tanis",
+    "episode": 15,
+    "title": {
+      "en": "Great Sphinx of Tanis",
+      "zh": "塔尼斯的斯芬克斯狮身人面像"
+    },
+    "artist": {
+      "en": "Unknown",
+      "zh": "佚名"
+    },
+    "date": {
+      "en": "Uncertain; competing attributions in the Louvre catalogue",
+      "zh": "原始年代未定；卢浮宫馆藏目录列有不同推定"
+    },
+    "hook": {
+      "en": "One stone figure bears the names of kings who lived centuries apart.",
+      "zh": "一尊石像，上面却留着相隔数百年的王名。"
+    },
+    "alt": {
+      "en": "Large pink granite sphinx with lion body and human head.",
+      "zh": "大型粉色花岗岩斯芬克斯，狮身人面。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "The Great Sphinx of Tanis combines a resting lion’s body with the head of an Egyptian king. Its pink granite stretches nearly five metres from front to back. The low body and straight forelegs give the figure the stillness of a guardian.",
+          "The hieroglyphs carry royal names from different periods. That makes the sculpture a record of reuse as well as a royal image. Its original date remains uncertain: the Louvre catalogue notes both a proposed link to Amenemhat II and a possible Fourth Dynasty origin."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The forelegs",
+            "text": "Follow the long straight lines from the paws toward the chest. Set low against the base, they make the figure appear firmly planted."
+          },
+          {
+            "title": "Royal insignia",
+            "text": "Look for the folds of the nemes headcloth, the cobra at the brow and the straight ceremonial beard below the chin."
+          },
+          {
+            "title": "Carved names",
+            "text": "In a close-up, look for the oval cartouches enclosing royal names. Notice how differently those small marks are scaled from the massive lion’s body."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Unknown",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "Uncertain; competing attributions in the Louvre catalogue",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Pink granite",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "183 cm high × 480 cm long × 154 cm wide",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Sully, Level −1, Room 338 (Crypt of the Sphinx)",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Watch for the contrast between the lion’s low body and the royal face above it.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010010062",
+            "title": "Louvre Collections: Great Sphinx of Tanis (A 23 / N 23)"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "塔尼斯大斯芬克斯把伏卧的狮子和古埃及国王的头部结合在一起。粉红色花岗岩从前到后延伸将近五米。低伏的身体和向前伸展的前腿，让它有一种守护者的沉静。",
+          "石上刻着不同时期的王名，既是王权的标记，也是石像被后世再利用的痕迹。它最初凿于何时仍不确定：卢浮宫馆藏目录列出两种看法，一种与阿蒙涅姆赫特二世有关，另一种则可能早至第四王朝。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "向前伸展的前腿",
+            "text": "顺着狮爪往胸前看。前腿和底座形成低低的长线，让庞大的身体像是牢牢伏在原处。"
+          },
+          {
+            "title": "王室标志",
+            "text": "看尼美斯头巾垂下的褶纹、额前的眼镜蛇标志，以及下巴下方笔直的礼仪假须。"
+          },
+          {
+            "title": "刻在石上的王名",
+            "text": "在近照里找包住王名的椭圆形王名圈。对照狮身的体量，会发现这些细小刻痕并不容易一眼看见。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "佚名",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "原始年代未定；卢浮宫馆藏目录列有不同推定",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "粉红色花岗岩",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "高183厘米，长480厘米，宽154厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "叙利馆地下1层338号展厅（斯芬克斯厅）",
+            "verification": "verified"
+          }
+        ],
+        "watch": "跟着短片看伏卧的狮身，再抬眼看它头上的王室标志。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010010062",
+            "title": "Louvre Collections: Great Sphinx of Tanis (A 23 / N 23)"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "Hd7DNbG7Ajs",
+        "url": "https://www.youtube.com/watch?v=Hd7DNbG7Ajs",
+        "duration": "1:57",
+        "title": "Learn to See More: The Great Sphinx of Tanis"
+      },
+      "zh": {
+        "id": "biRTmgtbhEY",
+        "url": "https://www.youtube.com/watch?v=biRTmgtbhEY",
+        "duration": "1:49",
+        "title": "游客看卢浮宫：塔尼斯的斯芬克斯狮身人面像"
+      }
+    },
+    "image": "/images/sphinx.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Shonagon, via Wikimedia Commons",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_;_A_23_;_Salt_3837.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_%3B_A_23_%3B_Salt_3837.jpg/1280px-Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_%3B_A_23_%3B_Salt_3837.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "hammurabi",
+      "hermaphroditus"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/sphinx.txt",
+        "zh": "scripts-final/cn/sphinx.txt"
+      },
+      "notes": [
+        "The attribution to Amenemhat II is one proposal; the catalogue also mentions a possible Fourth Dynasty date. Names were carved across periods; did not infer each ruler personally added a name or that all attest to original manufacture."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "hermaphroditus",
+    "slug": "sleeping-hermaphroditus",
+    "episode": 14,
+    "title": {
+      "en": "Sleeping Hermaphroditus",
+      "zh": "沉睡的双性人"
+    },
+    "artist": {
+      "en": "Unknown (figure), Gian Lorenzo Bernini (mattress and pillow)",
+      "zh": "本体作者不详；床垫与枕头为吉安·洛伦佐·贝尼尼所作"
+    },
+    "date": {
+      "en": "100–150 CE (figure), 1620 (mattress and pillow)",
+      "zh": "公元100至150年（本体）；1620年（床垫和枕头）"
+    },
+    "hook": {
+      "en": "The sleeper is ancient. The marble mattress is not.",
+      "zh": "沉睡者来自古罗马，身下的床垫却晚了一千多年。"
+    },
+    "alt": {
+      "en": "A marble figure lies asleep on its side on a buttoned marble mattress.",
+      "zh": "一个大理石人物侧卧在带纽扣凹陷的大理石床垫上沉睡。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "At the Louvre, a Roman figure from the first half of the second century CE rests on a mattress carved by Gian Lorenzo Bernini in 1620. Bernini worked the marble into a bed that appears to yield under the figure’s weight. The support changes the way the ancient sculpture occupies the room.",
+          "The sleeping figure is Hermaphroditus, a figure from classical mythology represented with both male and female physical features. Those features are not equally visible from every position. The work rewards walking around it rather than choosing a single front view."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "At rest",
+            "text": "Follow the curve from shoulder to hip. The bent leg interrupts the long line of the figure without dispelling the impression of sleep."
+          },
+          {
+            "title": "Seen from either side",
+            "text": "The back offers a long, continuous silhouette. From the other side, the body’s features and the fall of the drapery change what is visible."
+          },
+          {
+            "title": "Marble under pressure",
+            "text": "Look at the dips and creases next to the figure and pillow. Their changing depth makes the carved mattress seem to give under weight."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Unknown (figure), Gian Lorenzo Bernini (mattress and pillow)",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "100–150 CE (figure), 1620 (mattress and pillow)",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Marble",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "46.5 × 173.5 × 90.5 cm (H × L × W)",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Sully Wing, Room 348",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Watch how a change of viewpoint changes what the sculpture reveals.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010250571",
+            "title": "Hermaphrodite endormi | Louvre Collections"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "卢浮宫这件雕塑的本体创作于公元二世纪上半叶。1620年，贝尼尼用大理石为它雕出床垫和枕头：石面像是被身体压了下去，让原有的古罗马雕像有了安睡的空间。",
+          "沉睡的是古典神话人物赫马佛洛狄忒，雕像同时呈现男性和女性的身体特征。从不同方向看，能看到的细节并不一样。绕到另一侧，会比始终站在同一个位置看到更多。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "沉睡的姿态",
+            "text": "沿肩膀看到髋部，再注意弯曲的腿。身体的轮廓有起伏，却没有破坏安睡的感觉。"
+          },
+          {
+            "title": "两侧不同",
+            "text": "从背后看到的是一条连贯的轮廓；换到另一侧，身体特征和垂落的布褶会改变你能看到的细节。"
+          },
+          {
+            "title": "仿佛受力的石头",
+            "text": "留意人物身旁和枕边的凹陷与折痕。深浅的变化让坚硬的石料看起来像一张被压下去的床垫。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "本体作者不详；床垫与枕头为吉安·洛伦佐·贝尼尼所作",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "公元100至150年（本体）；1620年（床垫和枕头）",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "大理石",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "46.5 × 173.5 × 90.5 厘米（高 × 长 × 宽）",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "叙利馆348号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "留意镜头绕过雕塑时，哪些细节才逐渐显露。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010250571",
+            "title": "Hermaphrodite endormi | Louvre Collections"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "inWPEAUC-6E",
+        "url": "https://www.youtube.com/watch?v=inWPEAUC-6E",
+        "duration": "1:47",
+        "title": "Learn to See More: the Sleeping Hermaphroditus"
+      },
+      "zh": {
+        "id": "H8mL-Hn2B5Q",
+        "url": "https://www.youtube.com/watch?v=H8mL-Hn2B5Q",
+        "duration": "1:48",
+        "title": "游客看卢浮宫: 沉睡的双性人"
+      }
+    },
+    "image": "/images/hermaphroditus.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Pierre-Yves Beaudouin, via Wikimedia Commons",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sleeping_Hermaphroditus,_Louvre_Museum,_Paris_14_July_2013.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Sleeping_Hermaphroditus%2C_Louvre_Museum%2C_Paris_14_July_2013.jpg/1280px-Sleeping_Hermaphroditus%2C_Louvre_Museum%2C_Paris_14_July_2013.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "sphinx",
+      "young-martyr"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/hermaphroditus.txt",
+        "zh": "scripts-final/cn/hermaphroditus.txt"
+      },
+      "notes": [
+        "Catalogue dates the Roman figure to 100–150 CE; Bernini supplied mattress and pillow in 1620. Omitted myth details and avoided framing the staged viewpoints as a claim about real-world identity."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "young-martyr",
+    "slug": "the-young-martyr",
+    "episode": 13,
+    "title": {
+      "en": "The Young Martyr",
+      "zh": "年轻的殉道者"
+    },
+    "artist": {
+      "en": "Paul Delaroche",
+      "zh": "保罗·德拉罗什"
+    },
+    "date": {
+      "en": "1854–1855",
+      "zh": "1854至1855年"
+    },
+    "hook": {
+      "en": "A small halo lights a vast stretch of dark water.",
+      "zh": "一圈微光，照见幽暗水面上的少女。"
+    },
+    "alt": {
+      "en": "A young woman in white with a halo floats on her back on dark water, hands bound.",
+      "zh": "一名穿白衣、头上有光环的年轻女子仰面漂浮在深色水面上，双手被绑。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Paul Delaroche represents a young Christian martyr floating in what the painting’s longer title identifies as the Tiber. The picture begins after the decisive event: there is no struggle in view. The figure’s stillness makes the scene feel suspended between the appearance of sleep and the knowledge of what happened.",
+          "Delaroche keeps most of the canvas dark. The pale dress and the luminous ring around the young woman’s head draw the eye first; distance and incident are left to the margins. The halo gives the still figure a religious meaning without requiring the painter to show an act of faith or its punishment."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Hands and face",
+            "text": "Notice the hands held together and the quiet profile. Their small, contained shapes contrast with the broad, unbroken stretch of water."
+          },
+          {
+            "title": "The halo",
+            "text": "Follow the ring above her head and the light directly below it. The circle gives the scene a second focus beside the human figure."
+          },
+          {
+            "title": "Fabric and surface",
+            "text": "Trace the pale edges of the dress toward the water. Their ripples almost echo the surface, allowing the figure to merge with the darkness at the edges."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Paul Delaroche",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1854–1855",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "171 × 148 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Louvre-Lens, Galerie du Temps",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Let your eyes adjust to the darkness, then follow the three pale accents: face, dress and halo.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010066492",
+            "title": "Louvre Collections: La Jeune Martyre"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "保罗·德拉罗什画了一位漂浮在水面上的年轻殉道者。卢浮宫馆藏所录的别名点明，画中的河流是台伯河。画家没有表现她的挣扎，而是让故事停在事后：人物面容恬静，乍看像睡着了，但画名让这份宁静有了另一层分量。",
+          "整幅画大半沉在暗处。白衣与头部周围的光环最先吸引视线，远处的景象则退到边缘。正是这一圈微光，让我们看见的不只是水中的身影，也读出了画中的宗教含义。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "双手与脸庞",
+            "text": "看靠在一起的双手，再看少女安静的侧脸。这些收拢的小形状，与开阔而平缓的水面形成反差。"
+          },
+          {
+            "title": "水面上的光环",
+            "text": "沿着头部上方的光圈看向下方的亮色。除了人物本身，这个圆形也牢牢牵住了目光。"
+          },
+          {
+            "title": "衣料与水纹",
+            "text": "顺着白衣的边缘看到水面。衣裙的起伏近似水纹，越往边缘看，人物越像融进了夜色。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "保罗·德拉罗什",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1854至1855年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "171 × 148厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "卢浮宫朗斯分馆，时间长廊",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先让目光适应画面的暗处，再找少女的脸、白衣和光环这三处亮色。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010066492",
+            "title": "Louvre Collections: La Jeune Martyre"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "p96Yd9TQ7xM",
+        "url": "https://www.youtube.com/watch?v=p96Yd9TQ7xM",
+        "duration": "1:57",
+        "title": "Learn to See More: The Young Martyr"
+      },
+      "zh": {
+        "id": "1D5peT-KguQ",
+        "url": "https://www.youtube.com/watch?v=1D5peT-KguQ",
+        "duration": "1:47",
+        "title": "游客看卢浮宫: 年轻的殉道者"
+      }
+    },
+    "image": "/images/young-martyr.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Paul Delaroche, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:La_Jeune_Martyre_-_Paul_Delaroche_-_Muse_du_Louvre_Peintures_RF_1038.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/La_Jeune_Martyre_-_Paul_Delaroche_-_Muse_du_Louvre_Peintures_RF_1038.jpg/1280px-La_Jeune_Martyre_-_Paul_Delaroche_-_Muse_du_Louvre_Peintures_RF_1038.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "hermaphroditus",
+      "anne"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/young-martyr.txt",
+        "zh": "scripts-final/cn/young-martyr.txt"
+      },
+      "notes": [
+        "Paris Room 701 is stale; museum catalogue lists Louvre-Lens. Do not invent an identified historical martyr or claim to know the reason she was killed."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "anne",
+    "slug": "virgin-and-child-with-saint-anne",
+    "status": "published",
+    "title": {
+      "en": "The Virgin and Child with Saint Anne",
+      "zh": "圣母子与圣安妮"
+    },
+    "artist": {
+      "en": "Leonardo da Vinci",
+      "zh": "列奥纳多·达·芬奇"
+    },
+    "date": {
+      "en": "c. 1503–1519",
+      "zh": "约1503至1519年"
+    },
+    "hook": {
+      "en": "Three generations lean into a single movement.",
+      "zh": "三代人的身影，连成一个动作。"
+    },
+    "alt": {
+      "en": "Leonardo's Virgin and Child with Saint Anne, three generations and a lamb",
+      "zh": "列奥纳多《圣母子与圣安妮》，三代人与一只羔羊"
+    },
+    "image": "/images/anne.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Leonardo da Vinci / C2RMF, via Wikimedia Commons",
+      "licence": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALeonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "videos": {
+      "en": {
+        "id": "85Y3aErQLZI",
+        "url": "https://www.youtube.com/watch?v=85Y3aErQLZI",
+        "duration": "1:54",
+        "title": "Learn to See More: The Virgin and Child with St. Anne"
+      },
+      "zh": {
+        "id": "ZDRb2D7x-rA",
+        "url": "https://www.youtube.com/watch?v=ZDRb2D7x-rA",
+        "duration": "1:43",
+        "title": "游客看卢浮宫：圣母子与圣安妮"
+      }
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Saint Anne sits behind her daughter Mary, who leans from her lap toward the Christ Child. The child has turned to the lamb at his feet. Leonardo binds the three generations together so closely that the eye travels through the group before it has time to separate the figures.",
+          "In Christian imagery, the lamb can foreshadow Christ’s sacrifice. That possibility gives Mary’s reach a tension beyond the domestic scene: she may be steadying her child, drawing him back, or doing both. Anne’s quiet expression leaves the scene open rather than supplying an answer."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "A stable center",
+            "text": "Start at Anne’s head and follow Mary’s sloping torso. Anne stays relatively upright while Mary carries the movement down and to the right."
+          },
+          {
+            "title": "Hands and faces",
+            "text": "Mary reaches toward the child; he turns his face back and keeps his hands near the lamb. Their looks connect even as their bodies move apart."
+          },
+          {
+            "title": "Edges in soft light",
+            "text": "Compare the edge of a cheek with a fold of blue cloth. Leonardo lets some boundaries dissolve gradually instead of giving every figure a sharp contour."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Leonardo da Vinci",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "c. 1503–1519",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on poplar panel",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "168 × 130 cm (present panel)",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon Wing, Room 710",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Follow the movement from Anne’s face to Mary’s arms and down to the lamb.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010066107",
+            "title": "Louvre Collections: La Sainte Anne"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "圣安妮坐在女儿玛利亚身后。玛利亚从母亲膝上探身，伸手去扶正在逗弄羊羔的幼年耶稣。达·芬奇把三代人的身影安排得很紧凑，目光自然会沿着她们的动作，一路落到孩子身上。",
+          "在基督教图像里，羊羔可以预示耶稣日后的献祭。带着这一层意思再看，玛利亚的手既像在扶住孩子，也像要把他拉回来。圣安妮只是静静看着，画面并未替我们解释她在想什么。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "安静的支点",
+            "text": "从圣安妮的头部沿着玛利亚倾斜的上身往下看。前者相对端正，后者把画面的动势带向右下方。"
+          },
+          {
+            "title": "手与目光",
+            "text": "玛利亚伸手，孩子却一边挨着羊羔，一边回头望向她。身体朝向不同，视线仍然相连。"
+          },
+          {
+            "title": "柔和的边缘",
+            "text": "比较脸颊与蓝色衣褶的边缘。明暗慢慢过渡，有些轮廓几乎融入周围，而不是被一根线勾出来。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "列奥纳多·达·芬奇",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "约1503至1519年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "杨木板油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "168 × 130厘米（现存画板）",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆710号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "从圣安妮的脸看到玛利亚伸出的双臂，再顺势找到羊羔。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010066107",
+            "title": "Louvre Collections: La Sainte Anne"
+          }
+        ]
+      }
+    },
+    "related": [
+      "mona",
+      "winged",
+      "venus"
+    ],
+    "episode": 12,
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/virgin-child-st-anne.txt",
+        "zh": "scripts-final/cn/virgin-child-st-anne.txt"
+      },
+      "notes": [
+        "Do not assert character thoughts or a continuous decade of active painting. The current panel is wider than the original."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "astronomer",
+    "slug": "the-astronomer",
+    "episode": 11,
+    "title": {
+      "en": "The Astronomer",
+      "zh": "天文学家"
+    },
+    "artist": {
+      "en": "Johannes Vermeer",
+      "zh": "约翰内斯·维米尔"
+    },
+    "date": {
+      "en": "1668",
+      "zh": "1668年"
+    },
+    "hook": {
+      "en": "The sky fits on a tabletop.",
+      "zh": "一张桌子，装得下整片星空。"
+    },
+    "alt": {
+      "en": "A man seated at a table reaches toward a celestial globe, with an open book in front of him.",
+      "zh": "一名男子坐在桌边伸手触向天球仪，面前有一本打开的书。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Vermeer places a figure at a table within reach of the heavens, represented by a celestial globe. The Louvre identifies the globe as a design by Jodocus Hondius and the open book as a manual by Adriaan Metius. These are tools for studying the sky, not generic scholarly props.",
+          "No sitter has been securely identified. Rather than putting a name to the astronomer, look at the action Vermeer chose: the man has leaned forward and extended a hand, but his attention has not left the globe. The quiet makes this small gesture feel like the painting’s main event."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The reach",
+            "text": "Trace the line from the shoulder through the extended arm to the globe. The slight lean makes the still figure feel poised to act."
+          },
+          {
+            "title": "Light across the room",
+            "text": "Begin at the left window and compare the lit face and sleeve with the darker wall. Look at how the globe catches light on its curved surface."
+          },
+          {
+            "title": "Two kinds of reference",
+            "text": "Set the open book beside the globe in your mind. One offers text and an illustration; the other makes the sky something that can be turned by hand."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Johannes Vermeer",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1668",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "51 × 45 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Richelieu, Level 2, Room 837",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Follow the window light from the sleeve to the globe.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010064324",
+            "title": "Louvre Collections: The Astronomer"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "维米尔让一位学者坐在桌前，伸手便能碰到一座天球仪。卢浮宫辨认出，这是按洪迪乌斯的设计制作的球仪；桌上摊开的则是梅蒂乌斯的天文学手册。它们不是为了让房间显得有学问的摆设，而是用来研究天空的工具。",
+          "画中人的身份没有定论。不妨先把名字放在一边，看看维米尔选中的那一刻：学者已经前倾伸手，眼睛仍盯着球面。房间越安静，这个动作就越引人留意。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "伸出的手",
+            "text": "从肩膀顺着手臂看到球面。他的身体只向前倾了一点，就让静止的画面有了下一步。"
+          },
+          {
+            "title": "窗边的光",
+            "text": "比较受光的脸和衣袖，与后面较暗的墙。球面亮起的位置也在提示它是圆的。"
+          },
+          {
+            "title": "书页与球面",
+            "text": "把摊开的书和天球仪放在一起看：一个用文字和图示讲星空，一个把星空变成可以转动的模型。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "约翰内斯·维米尔",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1668年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "51 × 45厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "黎塞留馆2层837号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "顺着左窗进来的光，从衣袖看到天球仪。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010064324",
+            "title": "Louvre Collections: The Astronomer"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "LwyIWAjptFk",
+        "url": "https://www.youtube.com/watch?v=LwyIWAjptFk",
+        "duration": "1:55",
+        "title": "Learn to See More: The Astronomer"
+      },
+      "zh": {
+        "id": "HskdXpmZgHk",
+        "url": "https://www.youtube.com/watch?v=HskdXpmZgHk",
+        "duration": "1:42",
+        "title": "游客看卢浮宫：天文学家"
+      }
+    },
+    "image": "/images/astronomer.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Johannes Vermeer, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1280px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "anne",
+      "lacemaker"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/astronomer.txt",
+        "zh": "scripts-final/cn/astronomer.txt"
+      },
+      "notes": [
+        "Omit any firm claim about sitter identity; catalogue treats Leeuwenhoek identification as unproven."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "lacemaker",
+    "slug": "the-lacemaker",
+    "episode": 10,
+    "title": {
+      "en": "The Lacemaker",
+      "zh": "花边女工"
+    },
+    "artist": {
+      "en": "Johannes Vermeer",
+      "zh": "约翰内斯·维米尔"
+    },
+    "date": {
+      "en": "c. 1669–1670",
+      "zh": "约1669至1670年"
+    },
+    "hook": {
+      "en": "Vermeer brings a fine thread into focus and lets the nearer ones blur.",
+      "zh": "离我们最近的线反而模糊，指间的细线却清晰可见。"
+    },
+    "alt": {
+      "en": "A young woman in a yellow top bends over a blue lace pillow, holding bobbins and thread.",
+      "zh": "一名穿黄色上衣的年轻女子俯身在蓝色花边枕上，手持梭子和线。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Vermeer sets a woman making lace against a plain background, allowing a dip of the head and the positioning of her fingers to carry the picture. At roughly the height of a sheet of notebook paper, the canvas asks for a kind of attention close to the sitter’s own.",
+          "The strongest contrast is not between large objects. It is between loose threads near us, rendered as soft streaks of colour, and the fine threads near her hands. The eye keeps returning to this small patch of precision."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The lowered gaze",
+            "text": "Her inclined head and eyes direct attention down towards her hands. Follow that line rather than stopping at her face."
+          },
+          {
+            "title": "The bobbins",
+            "text": "Look at the small tools and the taut lines near her fingertips. A few narrow marks make the scale of the work clear."
+          },
+          {
+            "title": "The threads at the front",
+            "text": "Compare the softness of the red and pale strands spilling out on the left with the sharper marks at the work surface."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Johannes Vermeer",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "c. 1669–1670",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas mounted on wood",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "24 × 21 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Richelieu Wing, Room 837",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Compare the tools in her hands with the loose threads in the foreground.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010064918",
+            "title": "La Dentellière | Louvre Collections"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "维米尔把一位制作花边的女子放在简洁的背景前。低下的头、微微收拢的手指，已足以表现她的专注。画面比一张普通打印纸还矮，细节值得凑近慢看。",
+          "最明显的对比出现在两处丝线之间：近处松散的线像几道颜色，指尖附近的细线却绷得很紧。看着看着，目光便一次次回到手上的这一小片地方。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "低垂的目光",
+            "text": "顺着她的视线往下看，脸庞不是终点，双手才是。"
+          },
+          {
+            "title": "指尖的线轴",
+            "text": "留意手中的小工具和绷紧的线。寥寥几笔就让人看出，手上的活有多细。"
+          },
+          {
+            "title": "近处的丝线",
+            "text": "左前方垂落的红线和浅色丝线边缘较软，与她工作处清晰的细线对照鲜明。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "约翰内斯·维米尔",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "约1669至1670年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画，画布裱于木板",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "24 × 21 厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "黎塞留馆837号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "比较她手里的工具和前方松散的丝线，看看视线最后停在哪里。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010064918",
+            "title": "La Dentellière | Louvre Collections"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "Qsetl868n8c",
+        "url": "https://www.youtube.com/watch?v=Qsetl868n8c",
+        "duration": "2:00",
+        "title": "Learn to See More: the Lacemaker"
+      },
+      "zh": {
+        "id": "ete0XTH-gRA",
+        "url": "https://www.youtube.com/watch?v=ete0XTH-gRA",
+        "duration": "1:52",
+        "title": "游客看卢浮宫: 花边女工"
+      }
+    },
+    "image": "/images/lacemaker.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Johannes Vermeer / Musée du Louvre, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_(c.1669-1671).jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg/1280px-Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "astronomer",
+      "horatii"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/lacemaker.txt",
+        "zh": "scripts-final/cn/lacemaker.txt"
+      },
+      "notes": [
+        "Catalogue dimensions 24 × 21 cm, not 24.5 × 21 cm; sitter is not identified. No claim about optical equipment or Vermeer’s intent."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "horatii",
+    "slug": "oath-of-the-horatii",
+    "episode": 9,
+    "title": {
+      "en": "Oath of the Horatii",
+      "zh": "荷拉斯兄弟之誓"
+    },
+    "artist": {
+      "en": "Jacques-Louis David",
+      "zh": "雅克-路易·大卫"
+    },
+    "date": {
+      "en": "1784 (catalogue date), probably completed 1785",
+      "zh": "1784年（馆藏编年）；可能于1785年完成"
+    },
+    "hook": {
+      "en": "Three arches, three family groups, one oath.",
+      "zh": "三道拱门，把一场宣誓分成了三幕。"
+    },
+    "alt": {
+      "en": "Three brothers in a stone hall reach toward swords held by an older man; women sit grieving at the right.",
+      "zh": "石厅里三兄弟向一位年长男子手中的剑伸手；右侧女子们坐着悲伤。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Jacques-Louis David draws on a legend about Rome’s struggle with Alba Longa. He puts the emphasis on an oath before the fighting: three brothers extend their arms towards the swords their father raises. The Louvre dates the work to 1784 and records its probable completion in Rome in 1785.",
+          "The right side gives the oath a consequence before we see any outcome. The women and children huddle together while the brothers stand in near-unison. The contrast between those postures makes public resolve and private grief equally visible."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The arches",
+            "text": "Read the courtyard from left to right. Its three openings frame the brothers, the father and the family as distinct groups."
+          },
+          {
+            "title": "The raised hands",
+            "text": "Trace the reach of the brothers’ arms to the father’s lifted swords. The meeting of these gestures gives the oath a clear point of focus."
+          },
+          {
+            "title": "The weight of grief",
+            "text": "Compare the slumped shoulders and curving folds on the right with the repeated, rigid lines on the left."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Jacques-Louis David",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1784 (catalogue date), probably completed 1785",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "330 × 425 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon Wing, Room 702",
+            "verification": "verified"
+          }
+        ],
+        "watch": "See how the swords and the arches turn a legend into a scene you can read.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062239",
+            "title": "Le serment des Horaces | Louvre Collections"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "雅克-路易·大卫取材于罗马与阿尔巴隆加相争的传说，把画面留给交战前的誓言。三兄弟朝父亲举起的剑伸出手。卢浮宫将画作编年定为1784年，并在作品履历中指出，它很可能于1785年在罗马完成。",
+          "右边的女人和孩子彼此依偎，与左边几乎同一姿势的三兄弟形成鲜明对照。战斗尚未发生，大卫已经让我们看见一场公共誓言可能给家人带来的代价。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "三道拱门",
+            "text": "从左到右看，拱门依次框住兄弟、父亲和家人。建筑本身已经把故事分出了层次。"
+          },
+          {
+            "title": "交汇的手势",
+            "text": "顺着兄弟们伸出的手臂看向父亲举起的剑。不同方向的动作在这里相遇，誓言也有了一个看得见的焦点。"
+          },
+          {
+            "title": "低垂的身姿",
+            "text": "把右边下垂的肩膀和弯曲的衣褶，与左边反复出现的硬直线条放在一起看。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "雅克-路易·大卫",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1784年（馆藏编年）；可能于1785年完成",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "330 × 425 厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆702号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "看拱门怎样划分人物，再沿着伸出的手臂找到画面的中心。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062239",
+            "title": "Le serment des Horaces | Louvre Collections"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "MnZgG55lzFw",
+        "url": "https://www.youtube.com/watch?v=MnZgG55lzFw",
+        "duration": "2:00",
+        "title": "Learn to See More: The Oath of the Horatii"
+      },
+      "zh": {
+        "id": "Qi-pjPw7dxQ",
+        "url": "https://www.youtube.com/watch?v=Qi-pjPw7dxQ",
+        "duration": "1:44",
+        "title": "游客看卢浮宫：荷拉斯兄弟之誓"
+      }
+    },
+    "image": "/images/horatii.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Jacques-Louis David, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David,_Le_Serment_des_Horaces.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Jacques-Louis_David%2C_Le_Serment_des_Horaces.jpg/1280px-Jacques-Louis_David%2C_Le_Serment_des_Horaces.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "lacemaker",
+      "card-sharp"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/horatii.txt",
+        "zh": "scripts-final/cn/horatii.txt"
+      },
+      "notes": [
+        "Louvre catalogue headline is 1784; its detailed provenance places probable execution and completion in 1785. Display labels show both without conflating them."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "card-sharp",
+    "slug": "card-sharp-with-the-ace-of-diamonds",
+    "episode": 8,
+    "title": {
+      "en": "Card Sharp with the Ace of Diamonds",
+      "zh": "方块A的作弊者"
+    },
+    "artist": {
+      "en": "Georges de La Tour",
+      "zh": "乔治·德·拉图尔"
+    },
+    "date": {
+      "en": "c. 1636–1640",
+      "zh": "约1636至1640年"
+    },
+    "hook": {
+      "en": "The most important card is not on the table.",
+      "zh": "决定牌局的那张牌，不在桌上。"
+    },
+    "alt": {
+      "en": "Four people around a card table; the man on the left pulls an ace of diamonds from behind his back.",
+      "zh": "四个人围坐在牌桌旁；左侧男子从背后抽出一张方块A。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Georges de La Tour turns a card game into a drama the viewer can read before the young player can. To the left, a man draws an ace of diamonds from his waist. At the right, the well-dressed player is still studying his hand. What matters is the difference between what each person appears to see and what the painter lets us see.",
+          "The Louvre dates this painting to about 1636–1640. A related painting at the Kimbell Art Museum has a different concealed card, an ace of clubs. Here the diamond ace, the serving of wine and the women’s sideways glances draw attention to several places at once, making distraction part of the subject."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Hidden ace",
+            "text": "Look below the table at the left, just behind the player’s waist. The bright face of the card is directed toward us."
+          },
+          {
+            "title": "Sideways glances",
+            "text": "Compare the seated woman’s eyes with her pointing fingers and the server’s eyes with the vessel she holds. Gaze and gesture do not always lead to the same place."
+          },
+          {
+            "title": "The youth’s side of the table",
+            "text": "Look at the gap between the youth and the other three, then at his downcast eyes and the rich patterns of his sleeve. The figure who looks most conspicuous is the one least aware of the action."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Georges de La Tour",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "c. 1636–1640",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "106 × 146 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Sully, Level 2, Room 912",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Start at the left edge, then follow the glances across the table.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010066276",
+            "title": "Louvre Collections: The Cheat with the Ace of Diamonds"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "乔治·德·拉图尔画的是一局观众比当事人先看懂的牌。左边的男子从腰间抽出方块A，右边衣着华丽的年轻人还在低头看自己手里的牌。画家让我们看见两边，却没有让画中人共享我们的视野。",
+          "卢浮宫将这幅作品定在约1636至1640年。金贝尔艺术博物馆藏有一件相近的作品，藏起的却是梅花A。在这一幅里，方块A、递上的酒和两位女子斜过去的目光，各自把我们的眼睛引向不同方向。分心，正是这场戏的一部分。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "腰间的牌",
+            "text": "往画面左侧桌沿下方看，男子腰后露出一张牌，明亮的牌面恰好朝着观众。"
+          },
+          {
+            "title": "侧过去的目光",
+            "text": "比较坐着的女子看向哪里、手指又指向哪里；再看侍女手里拿着酒具，眼睛却在看什么。"
+          },
+          {
+            "title": "右边的年轻人",
+            "text": "他和另外三人之间隔出一段空隙。华丽的袖子很显眼，眼睛却只落在自己手里的牌上。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "乔治·德·拉图尔",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "约1636至1640年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "106 × 146厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "叙利馆2层912号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先从画面左边找牌，再沿着几个人的视线看过去。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010066276",
+            "title": "Louvre Collections: The Cheat with the Ace of Diamonds"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "k8n6fzXWYPQ",
+        "url": "https://www.youtube.com/watch?v=k8n6fzXWYPQ",
+        "duration": "1:42",
+        "title": "Learn to See More: The Card Sharp with the Ace of Diamonds"
+      },
+      "zh": {
+        "id": "vs-imdH411Q",
+        "url": "https://www.youtube.com/watch?v=vs-imdH411Q",
+        "duration": "1:26",
+        "title": "游客看卢浮宫: 方块A的作弊者"
+      }
+    },
+    "image": "/images/card-sharp.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Georges de La Tour; photo Shonagon, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg/1280px-Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "horatii",
+      "wedding-cana"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/card-sharp.txt",
+        "zh": "scripts-final/cn/card-sharp.txt"
+      },
+      "notes": [
+        "Supersedes the draft date c. 1636–1638. No inferred certainty about who knew exactly what."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "wedding-cana",
+    "slug": "wedding-at-cana",
+    "episode": 7,
+    "title": {
+      "en": "Wedding at Cana",
+      "zh": "迦拿的婚宴"
+    },
+    "artist": {
+      "en": "Paolo Veronese",
+      "zh": "保罗·委罗内塞"
+    },
+    "date": {
+      "en": "1562–1563",
+      "zh": "1562至1563年"
+    },
+    "hook": {
+      "en": "The most important guest barely moves amid a banquet in full swing.",
+      "zh": "婚宴正热闹，画中最重要的客人却几乎没有动作。"
+    },
+    "alt": {
+      "en": "A crowded wedding banquet at long tables in a courtyard, with musicians in the centre foreground.",
+      "zh": "庭院里的长桌旁挤满参加婚宴的人，前景中央有乐师。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Paolo Veronese painted this enormous canvas in 1562–63 for the dining hall of the Benedictine monastery of San Giorgio Maggiore in Venice. He sets the biblical story of water turning into wine in a setting that would have been familiar to a Renaissance Venetian audience: extravagant dress, musicians, and servants making their way through an elaborate feast.",
+          "The size is striking, but the painting also rewards a quieter discovery. Jesus sits in the middle with Mary beside him, while the action connected to the miracle unfolds among the servants. Veronese gives the story a still center without stopping the party around it."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The still center",
+            "text": "Look along the long white tablecloth to Jesus and Mary. Their relatively quiet poses stand out against the turns and gestures of nearby guests."
+          },
+          {
+            "title": "Jars below the table",
+            "text": "Look down and to the right of the musicians, where a servant works beside a large jar. The action connected to the miracle is low in the scene, away from the central seat."
+          },
+          {
+            "title": "A band in the foreground",
+            "text": "Find the player dressed in white and trace the bows and instruments around him. The music occupies the open space between the viewer and the banquet table."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Paolo Veronese",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1562–1563",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "677 × 994 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon Wing, Room 711 (Salle des États)",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Find the motionless center, then let the servants and musicians lead your eye outward.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010064382",
+            "title": "Louvre Collections: Les Noces de Cana"
+          },
+          {
+            "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+            "title": "Louvre: The Salle des États"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "1562至1563年，委罗内塞为威尼斯圣乔治马焦雷修道院的餐厅绘制了这幅巨画。他画的是《圣经》中清水变成葡萄酒的故事，却把场景搬到了文艺复兴时期的威尼斯宴席：宾客盛装，乐师奏乐，仆人穿行其间。",
+          "站远看，最醒目的是画幅；走近些，才发现神迹在画中的安排并不张扬。耶稣和玛利亚静坐中央，神迹却从仆人手上的活计里显露出来。宴席并没有因此停下来，这份热闹恰好衬出了中心的安静。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "安静的中心",
+            "text": "沿着铺有白桌布的长桌找到耶稣与玛利亚。与附近宾客转身、交谈的动作相比，两人显得格外安静。"
+          },
+          {
+            "title": "画面右下的石缸",
+            "text": "把视线从乐师移到右下方，找正在大缸旁忙碌的仆人。与神迹有关的动作没有占据画面正中央，而是发生在席桌下方。"
+          },
+          {
+            "title": "前景的乐师",
+            "text": "找到身穿白衣的乐师，看看周围的琴弓和乐器。这群人占据着观众与长桌之间的空地，让人仿佛就站在宴席旁。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "保罗·委罗内塞",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1562至1563年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "677 × 994厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆711号展厅（国家厅）",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先找到安静的画面中心，再跟着仆人和乐师把目光移开。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010064382",
+            "title": "Louvre Collections: Les Noces de Cana"
+          },
+          {
+            "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+            "title": "Louvre: The Salle des États"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "WPx14QuI25U",
+        "url": "https://www.youtube.com/watch?v=WPx14QuI25U",
+        "duration": "1:52",
+        "title": "Learn to See More: The Wedding at Cana"
+      },
+      "zh": {
+        "id": "KjlcfH7_keA",
+        "url": "https://www.youtube.com/watch?v=KjlcfH7_keA",
+        "duration": "1:59",
+        "title": "游客看卢浮宫: 迦拿的婚宴"
+      }
+    },
+    "image": "/images/wedding-cana.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Paolo Veronese; photo Shonagon, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_;_MR_384.jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg/1280px-Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "card-sharp",
+      "coronation"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/wedding-at-cana.txt",
+        "zh": "scripts-final/cn/wedding-at-cana.txt"
+      },
+      "notes": [
+        "No definite identification of the white-clad musician as Veronese. The Gospel’s six jars are not asserted to be readily countable in the painting."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "coronation",
+    "slug": "the-coronation-of-napoleon",
+    "episode": 6,
+    "title": {
+      "en": "The Coronation of Napoleon",
+      "zh": "拿破仑加冕"
+    },
+    "artist": {
+      "en": "Jacques-Louis David",
+      "zh": "雅克-路易·大卫"
+    },
+    "date": {
+      "en": "1805–1807 (minor retouching in 1808)",
+      "zh": "1805至1807年（1808年略有修整）"
+    },
+    "hook": {
+      "en": "Napoleon already wears a crown. Whose is he holding?",
+      "zh": "拿破仑已经戴着冠冕，手里举的又是谁的？"
+    },
+    "alt": {
+      "en": "Huge David painting of Napoleon crowning Josephine in Notre-Dame.",
+      "zh": "大卫的巨幅油画：拿破仑在巴黎圣母院为约瑟芬加冕。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Jacques-Louis David’s canvas takes us to Notre-Dame in Paris on 2 December 1804. Napoleon has already crowned himself. David shows the moment he raises a crown over Joséphine, who kneels before him. Pope Pius VII sits just behind, a participant in the ceremony without being the person who places this crown.",
+          "Painted primarily between 1805 and 1807, the Louvre’s version was commissioned by Napoleon. David included Napoleon’s mother in the gallery even though she did not attend. The work records a ceremony, but it also shows how a ruler wanted that ceremony to be remembered."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Suspended crown",
+            "text": "Notice the clear gap above Joséphine’s head. The crown has not landed: the painter keeps the whole room poised between gesture and result."
+          },
+          {
+            "title": "Seated pope",
+            "text": "Look immediately behind Napoleon for Pius VII and his raised hand. Compare that short gesture with Napoleon’s extended arms."
+          },
+          {
+            "title": "Imperial gallery",
+            "text": "Look up to the seated figure at the center of the gallery: Napoleon’s mother. Her central placement gives an absent spectator a prominent place in the painted event."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Jacques-Louis David",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1805–1807 (minor retouching in 1808)",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "621 × 979 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon, Level 1, Room 702",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Find the gap between the raised crown and Joséphine.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065720",
+            "title": "Louvre Collections: The Coronation of Napoleon"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "大卫把场景放在1804年12月2日的巴黎圣母院。拿破仑已为自己加冕；画家选中的，是他把另一顶冠冕举到约瑟芬头顶的时刻。皇后正跪在他面前，教皇庇护七世就坐在后方，参与仪式，却不是为皇后戴上冠冕的人。",
+          "卢浮宫的这幅巨作由拿破仑委托，主要绘于1805至1807年。拿破仑的母亲当天没有到场，大卫却仍把她安排在观礼席的显眼位置。画面让我们看见的不只是典礼，也包括委托人希望后世怎样记住这场典礼。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "悬在半空的冠冕",
+            "text": "约瑟芬头顶与冠冕之间还有一段空隙。大卫把画面停在动作尚未完成的那一刻。"
+          },
+          {
+            "title": "坐着的教皇",
+            "text": "从拿破仑身后找庇护七世抬起的手，再与拿破仑举起的双臂相比。两种动作的分量并不相同。"
+          },
+          {
+            "title": "观礼席的中心",
+            "text": "抬眼看楼座正中的坐姿人物：那是拿破仑的母亲。真实典礼上的缺席者，在画里反而很醒目。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "雅克-路易·大卫",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1805至1807年（1808年略有修整）",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "621 × 979厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆1层702号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "看看冠冕与约瑟芬头顶之间，画家留了多大的空隙。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065720",
+            "title": "Louvre Collections: The Coronation of Napoleon"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "qrZuUy_7Ikk",
+        "url": "https://www.youtube.com/watch?v=qrZuUy_7Ikk",
+        "duration": "1:57",
+        "title": "Learn to See More: The Coronation of Napoleon"
+      },
+      "zh": {
+        "id": "rya8bot_Fkk",
+        "url": "https://www.youtube.com/watch?v=rya8bot_Fkk",
+        "duration": "1:54",
+        "title": "游客看卢浮宫: 拿破仑加冕"
+      }
+    },
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Jacques-Louis David, via Wikimedia Commons",
+      "licence": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3AJacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "related": [
+      "wedding-cana",
+      "raft"
+    ],
+    "image": "/images/coronation.jpg",
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/coronation.txt",
+        "zh": "scripts-final/cn/coronation.txt"
+      },
+      "notes": [
+        "Identify Louvre INV 3699, not the later Versailles version. Omit sweeping claim that European monarchs were normally crowned by the pope."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "raft",
+    "slug": "raft-of-the-medusa",
+    "episode": 5,
+    "title": {
+      "en": "Raft of the Medusa",
+      "zh": "梅杜萨之筏"
+    },
+    "artist": {
+      "en": "Théodore Géricault",
+      "zh": "泰奥多尔·热里柯"
+    },
+    "date": {
+      "en": "1818–1819",
+      "zh": "1818–1819年"
+    },
+    "hook": {
+      "en": "A ship barely registers on the horizon, yet the whole painting reaches for it.",
+      "zh": "地平线上的船小得几乎看不见，整幅画却都在向它伸手。"
+    },
+    "alt": {
+      "en": "Survivors on a wooden raft at sea, some lying in the foreground and others waving toward a distant ship.",
+      "zh": "海上的木筏上挤着幸存者，前景有人躺倒，另一些人向远处的船挥手。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "When the French frigate Méduse ran aground in 1816, survivors were left adrift on a makeshift raft. Théodore Géricault gave that recent disaster the scale of a grand history painting. At the Paris Salon of 1819, he showed the work under the more general title Scene of a Shipwreck.",
+          "The picture takes place after the wreck. Figures rise in stages from the front edge of the raft toward a man holding up a cloth. The speck on the horizon makes sense of their gestures, but its tiny size gives no assurance that anyone has seen them."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The climb",
+            "text": "Start at the foreground with the bodies laid out low. Follow the backs and lifted arms until your eye reaches the cloth."
+          },
+          {
+            "title": "A competing triangle",
+            "text": "Trace the mast and its ropes, then compare their slope with the rise of the people. The raft seems pulled in more than one direction."
+          },
+          {
+            "title": "The distant ship",
+            "text": "Look along the horizon just beyond the signaling group. Compare the ship’s scale with that of the figures closest to you."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Théodore Géricault",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1818–1819",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "491 × 716 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon, Level 1, Room 700 (Salle Mollien)",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Follow the figures from the edge of the raft to the person waving at the top.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010059199",
+            "title": "Louvre Collections: The Raft of the Medusa (INV 4884)"
+          },
+          {
+            "url": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+            "title": "Louvre visitor trail: Romanticism, topicality, sensuality…"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "1816年，法国军舰“梅杜萨号”搁浅，一些人只能乘临时搭起的木筏漂流。泰奥多尔·热里柯把这场刚发生不久的海难画成一幅巨制。1819年，他以较笼统的《海难场景》为题，将它送到巴黎沙龙展出。",
+          "画家选择的并不是船触礁的一刻。木筏上的人从前景一路向上，最后汇集到那个挥布的人身上。远处一个小点解释了他们为什么奋力挥手，却没有告诉我们，他们是否已经被看见。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "逐级抬高的身体",
+            "text": "从木筏前沿低伏的身体看起，沿着背部和举起的手臂往上，一直看到挥动的布。"
+          },
+          {
+            "title": "另一组三角形",
+            "text": "沿桅杆和缆绳看，再回看人群上升的斜线。两组斜线让木筏像是同时被拉向不同方向。"
+          },
+          {
+            "title": "远处的船",
+            "text": "越过挥手的人群，在地平线上找那艘船。它小得几乎不像是这么多人共同望向的目标。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "泰奥多尔·热里柯",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1818–1819年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "491 × 716厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆1层700号展厅（莫利安厅）",
+            "verification": "verified"
+          }
+        ],
+        "watch": "顺着短片的视线，从木筏边缘看到最高处挥布的人。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010059199",
+            "title": "Louvre Collections: The Raft of the Medusa (INV 4884)"
+          },
+          {
+            "url": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+            "title": "Louvre visitor trail: Romanticism, topicality, sensuality…"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "QQ1hoX_cORU",
+        "url": "https://www.youtube.com/watch?v=QQ1hoX_cORU",
+        "duration": "1:57",
+        "title": "Learn to See More: The Raft of the Medusa"
+      },
+      "zh": {
+        "id": "vXTxhhzXh3w",
+        "url": "https://www.youtube.com/watch?v=vXTxhhzXh3w",
+        "duration": "1:47",
+        "title": "游客看卢浮宫：梅杜萨之筏"
+      }
+    },
+    "image": "/images/raft.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Théodore Géricault, via Wikimedia Commons",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+      "note": "Wikimedia Commons; licence per Commons metadata, checked 2026-12-13."
+    },
+    "related": [
+      "coronation",
+      "liberty"
+    ],
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/raft-of-medusa.txt",
+        "zh": "scripts-final/cn/raft-of-medusa.txt"
+      },
+      "notes": [
+        "Distinguished the finished canvas from the Louvre’s separately catalogued 1818 study. Described the frigate as running aground rather than sinking on impact; omitted figures for deaths and survivors as unnecessary."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "liberty",
+    "slug": "liberty-leading-the-people",
+    "episode": 4,
+    "title": {
+      "en": "Liberty Leading the People",
+      "zh": "自由引导人民"
+    },
+    "artist": {
+      "en": "Eugène Delacroix",
+      "zh": "欧仁·德拉克洛瓦"
+    },
+    "date": {
+      "en": "1830",
+      "zh": "1830年"
+    },
+    "hook": {
+      "en": "A figure steps out of the smoke carrying the French tricolour.",
+      "zh": "一面三色旗，从烟尘中升起。"
+    },
+    "alt": {
+      "en": "Delacroix painting of Liberty with flag and musket leading fighters.",
+      "zh": "德拉克洛瓦的油画：自由女神举旗持枪带领战斗者。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Delacroix’s painting responds to the July Revolution of 1830, which ended the reign of Charles X. The scene evokes an uprising in Paris, but the woman advancing at its centre is Liberty personified. She belongs both to the street pictured around her and to the language of allegory.",
+          "The flag rises above a crowd that seems to move towards us. Delacroix builds a broad base of overturned objects and fallen bodies, then carries the eye up to an open patch of sky. The composition gives the painting its forward rush without losing hold of what lies at ground level."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The tricolour",
+            "text": "Start at the strong blue, white and red overhead. Glimpses of those colours elsewhere lead the eye back into the crowd."
+          },
+          {
+            "title": "Up from the foreground",
+            "text": "The low bodies and debris form a broad base; the flag sits near the apex. That triangular arrangement holds the restless figures together."
+          },
+          {
+            "title": "Through the haze",
+            "text": "Look past the boy on the right towards the distant towers. Their faint edges give the crowded foreground a location and a sense of depth."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Eugène Delacroix",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1830",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "260 × 325 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon Wing, Room 700",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Follow the flag’s colours back down through the crowd.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065872",
+            "title": "Le 28 juillet 1830. La Liberté guidant le peuple | Louvre Collections"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "德拉克洛瓦借这幅画回应1830年的法国七月革命，那场革命终结了查理十世的统治。画里是巴黎的街头，但中央举旗前行的女子并非一位可考的历史人物，而是被赋予人形的“自由”。",
+          "旗帜把目光引向上方，人群却仿佛从画里向我们涌来。底部的残骸和倒下的人把画面压得很低，对照着烟尘之上露出的天空。向前的力量与地面上的代价，都留在同一画面里。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "三色如何呼应",
+            "text": "先看旗帜上最醒目的蓝、白、红，再在人群中寻找零星的同色，它们会把目光带回画面内部。"
+          },
+          {
+            "title": "从低处向上",
+            "text": "地面的人与残骸形成宽阔的底边，旗帜靠近顶点。三角形的布局把方向各异的人物收在一起。"
+          },
+          {
+            "title": "烟雾之后",
+            "text": "越过右侧少年看向远处隐约的塔楼。模糊的轮廓让拥挤的前景多了一层空间，也把场景指向巴黎。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "欧仁·德拉克洛瓦",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1830年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "260 × 325 厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆700号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "沿着旗帜的颜色往下看，你会发现蓝、白、红也散落在人群中。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010065872",
+            "title": "Le 28 juillet 1830. La Liberté guidant le peuple | Louvre Collections"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "rD71cIT_V4o",
+        "url": "https://www.youtube.com/watch?v=rD71cIT_V4o",
+        "duration": "1:35",
+        "title": "Learn to See More: Liberty Leading the People"
+      },
+      "zh": {
+        "id": "3H-8LyMFX94",
+        "url": "https://www.youtube.com/watch?v=3H-8LyMFX94",
+        "duration": "1:21",
+        "title": "游客看卢浮宫：自由引导人民"
+      }
+    },
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Eugène Delacroix, via Wikimedia Commons",
+      "licence": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALa_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "related": [
+      "raft",
+      "venus"
+    ],
+    "image": "/images/liberty.jpg",
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/liberty.txt",
+        "zh": "scripts-final/cn/liberty.txt"
+      },
+      "notes": [
+        "Distinguished July Revolution from 1789; central figure is an allegory. Avoided definitive occupations for the individuals and kept detail descriptions visual."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "venus",
+    "slug": "venus-de-milo",
+    "episode": 3,
+    "title": {
+      "en": "Venus de Milo",
+      "zh": "米洛的维纳斯"
+    },
+    "artist": {
+      "en": "Unknown",
+      "zh": "不详"
+    },
+    "date": {
+      "en": "c. 150–125 BCE",
+      "zh": "约公元前150至125年"
+    },
+    "hook": {
+      "en": "The statue has lost both arms, but its body still seems to turn.",
+      "zh": "双臂已经不在了，身体却像还在转动。"
+    },
+    "alt": {
+      "en": "Marble statue of Venus de Milo with draped lower body and missing arms.",
+      "zh": "米洛的维纳斯大理石像，下身裹布，双臂缺失。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Found on the Greek island of Milos in 1820, this marble figure is usually identified as Aphrodite, whom the Romans called Venus. The identification is plausible rather than certain: without the arms or anything they might have held, the figure no longer gives us all the clues an ancient viewer would have had.",
+          "The missing pieces can draw attention away from what survives. The torso turns one way while the hips and drapery pull the other. The sculptor sets those movements against a composed face, making the figure feel poised rather than frozen."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Shoulders and hips",
+            "text": "Compare the slant across the shoulders with the angle of the waist. The upper and lower body do not face quite the same way."
+          },
+          {
+            "title": "Drapery at the hip",
+            "text": "Find the broad edge where fabric meets bare stone, then follow it down into the deeper, shadowed folds."
+          },
+          {
+            "title": "Arm attachments",
+            "text": "The Louvre records a socket for a separately attached left arm. The evidence of how the statue was assembled cannot tell us exactly how she held it."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Unknown",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "c. 150–125 BCE",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Parian marble",
+            "verification": "verified"
+          },
+          {
+            "label": "Height",
+            "value": "204 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Sully Wing, Room 345",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Follow the turn from the waist to the shoulders before looking at the missing arms.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010277627",
+            "title": "Louvre Collections: Vénus de Milo"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "这尊大理石雕像于1820年在希腊米洛岛出土。人们通常认为她是希腊神话中的阿佛洛狄忒，也就是罗马神话中的维纳斯。不过，双臂和原本可能握在手中的物件都没有保存下来，身份与姿势仍有讨论的余地。",
+          "别让断臂抢走所有注意力。她的上半身微微转向一侧，髋部和衣褶却把视线带向另一侧。身体有转势，脸上却很平静；这份动静之间的平衡，正是整尊雕像耐看的地方。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "肩线与腰线",
+            "text": "比较肩线的斜度和腰部的方向。两者并不完全一致，转身的感觉就藏在这点差别里。"
+          },
+          {
+            "title": "髋部的衣褶",
+            "text": "从衣料与裸露肌肤相接的宽边往下看，浅浅的纹路逐渐变成带有深影的褶皱。"
+          },
+          {
+            "title": "左臂的接合处",
+            "text": "卢浮宫记录了安装左臂的榫孔，说明这只手臂原本是另接上去的；但接合方式并不能告诉我们她当时摆的是什么姿势。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "不详",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "约公元前150至125年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "帕罗斯大理石",
+            "verification": "verified"
+          },
+          {
+            "label": "高度",
+            "value": "204厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "叙利馆345号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "先沿着腰线看到肩膀，再回头看双臂留下的空白。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010277627",
+            "title": "Louvre Collections: Vénus de Milo"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "2YBcP-uNt14",
+        "url": "https://www.youtube.com/watch?v=2YBcP-uNt14",
+        "duration": "1:42",
+        "title": "Learn to See More: The Venus de Milo"
+      },
+      "zh": {
+        "id": "hIPZJfL9aaY",
+        "url": "https://www.youtube.com/watch?v=hIPZJfL9aaY",
+        "duration": "1:27",
+        "title": "游客看卢浮宫：米洛的维纳斯"
+      }
+    },
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Wilfredo Rodríguez (Wilfredor), via Wikimedia Commons",
+      "licence": "CC0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVenus_de_Milo_from_Paris_Project%2C_44.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "related": [
+      "liberty",
+      "mona"
+    ],
+    "image": "/images/venus.jpg",
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/venus-de-milo.txt",
+        "zh": "scripts-final/cn/venus-de-milo.txt"
+      },
+      "notes": [
+        "Keep the identification conventional, not definitive; no arm reconstruction is endorsed."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "mona",
+    "slug": "mona-lisa",
+    "episode": 2,
+    "title": {
+      "en": "Mona Lisa",
+      "zh": "蒙娜丽莎"
+    },
+    "artist": {
+      "en": "Leonardo da Vinci",
+      "zh": "列奥纳多·达·芬奇"
+    },
+    "date": {
+      "en": "1503–1519",
+      "zh": "1503至1519年"
+    },
+    "hook": {
+      "en": "A portrait whose expression is hardest to pin down at the edges.",
+      "zh": "最难说清的那一丝表情，就藏在看不清的边线上。"
+    },
+    "alt": {
+      "en": "Leonardo portrait of Mona Lisa seated with hands folded before a landscape.",
+      "zh": "达·芬奇的肖像：蒙娜丽莎双手交叠坐在风景前。"
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Leonardo da Vinci’s portrait of Lisa Gherardini is quieter than the crowds that gather around it. The sitter holds our gaze while resting one hand over the other. Around her lips and cheeks, tones melt into one another in the technique known as sfumato, leaving her expression open to more than one reading.",
+          "The painting was stolen from the Louvre in 1911 and recovered two years later. The publicity is part of its modern story, but the portrait still rewards attention to small things: a shadow at the mouth, the edge of a sleeve and the winding landscape behind the sitter."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The corner of the mouth",
+            "text": "Look where the lip meets the cheek. The change in tone is gradual enough that an edge can be hard to locate."
+          },
+          {
+            "title": "The hands",
+            "text": "Compare the clearer overlap of her hands with the soft transitions of her face. The hands give the lower part of the portrait a steady anchor."
+          },
+          {
+            "title": "The road behind her",
+            "text": "On the left, follow the winding path into the hazy landscape. The turn from nearby hands to faraway terrain stretches the painting’s depth."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Leonardo da Vinci",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1503–1519",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on poplar panel",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "79.4 × 53.4 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon Wing, Room 711",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Watch how Leonardo moves from the softly shaded face to the more firmly outlined hands.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062370",
+            "title": "Portrait de Lisa Gherardini (La Joconde) | Louvre Collections"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "达·芬奇笔下的丽莎·盖拉尔迪尼，神态比画前的人群安静得多。她双手轻轻交叠，目光朝向观众。嘴角和面颊的明暗像薄雾一样过渡，这种处理称为晕涂法，也给她的表情留出了想象的余地。",
+          "画作1911年从卢浮宫失窃，两年后找回。失窃新闻是它成名历程的一部分；真正值得停下来看的，仍是画里的小地方：嘴边的一点阴影、手与衣袖交接的边缘、身后蜿蜒的山水。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "找不到的边线",
+            "text": "看看嘴唇和面颊交界的地方。颜色渐渐变暗，却很难指出轮廓究竟在哪里。"
+          },
+          {
+            "title": "交叠的双手",
+            "text": "与脸部柔和的明暗相比，两手交叠的关系更清楚。手的姿态也让画面下方显得平稳。"
+          },
+          {
+            "title": "身后的小路",
+            "text": "沿左侧弯曲的小路望向远处。目光从近处的手转到朦胧的山水，画面一下子有了纵深。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "列奥纳多·达·芬奇",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1503至1519年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "杨木板油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "79.4 × 53.4 厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆711号展厅",
+            "verification": "verified"
+          }
+        ],
+        "watch": "留意达·芬奇怎样从明暗柔和的脸庞，过渡到轮廓较清楚的双手。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/ark:/53355/cl010062370",
+            "title": "Portrait de Lisa Gherardini (La Joconde) | Louvre Collections"
+          }
+        ]
+      }
+    },
+    "status": "published",
+    "videos": {
+      "en": {
+        "id": "ebOEr2gJGAA",
+        "url": "https://www.youtube.com/watch?v=ebOEr2gJGAA",
+        "duration": "1:33",
+        "title": "Learn to See More: The Mona Lisa"
+      },
+      "zh": {
+        "id": "ggxOegdHFq0",
+        "url": "https://www.youtube.com/watch?v=ggxOegdHFq0",
+        "duration": "1:18",
+        "title": "游客看卢浮宫：蒙娜丽莎"
+      }
+    },
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Leonardo da Vinci / C2RMF, via Wikimedia Commons",
+      "licence": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "related": [
+      "venus",
+      "winged"
+    ],
+    "image": "/images/mona.jpg",
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/mona-lisa.txt",
+        "zh": "scripts-final/cn/mona-lisa.txt"
+      },
+      "notes": [
+        "Catalogue gives unframed dimensions 79.4 × 53.4 cm. Kept recovery in 1913; omitted universal claims about gaze, smile and fame."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "winged",
+    "slug": "winged-victory-of-samothrace",
+    "status": "published",
+    "title": {
+      "en": "The Winged Victory of Samothrace",
+      "zh": "萨莫色雷斯胜利女神"
+    },
+    "artist": {
+      "en": "Unknown",
+      "zh": "不详"
+    },
+    "date": {
+      "en": "c. 200–175 BCE",
+      "zh": "约公元前200至175年"
+    },
+    "hook": {
+      "en": "Where does the wind come from in a sculpture made of stone?",
+      "zh": "明明是大理石，风却像有了方向。"
+    },
+    "alt": {
+      "en": "The headless marble Winged Victory alighting on a ship's prow in the Louvre",
+      "zh": "卢浮宫里无头的大理石胜利女神，降落在一艘战舰的船头"
+    },
+    "image": "/images/winged.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Wilfredo Rodríguez (Wilfredor), via Wikimedia Commons",
+      "licence": "CC0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANike_of_Samothrace%2C_Paris%2C_Louvre.jpg",
+      "note": "Source file and licence verified on Wikimedia Commons 2026-12-14; replaced undocumented prototype asset."
+    },
+    "videos": {
+      "en": {
+        "id": "4apCEQIkAK0",
+        "url": "https://www.youtube.com/watch?v=4apCEQIkAK0",
+        "duration": "1:32",
+        "title": "Learn to See More: WINGED VICTORY OF SAMOTHRACE"
+      },
+      "zh": {
+        "id": "j5iYhREDQyk",
+        "url": "https://www.youtube.com/watch?v=j5iYhREDQyk",
+        "duration": "1:18",
+        "title": "游客看卢浮宫：萨莫色雷斯的胜利女神"
+      }
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "Nike, the Greek goddess of victory, appears to alight on the prow of a ship. The monument was found in 1863 on the island of Samothrace, where it once stood in the Sanctuary of the Great Gods. The ship suggests a connection to naval victory, but it does not settle which event, if any, the monument commemorated.",
+          "In the Louvre, the sculpture is high on the Daru staircase. The climb reveals why its silhouette alone is not the whole story: smooth, almost weightless cloth hugs the body, while deeper folds stretch away from it. The stone seems to register wind from more than one angle."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "Clinging cloth",
+            "text": "Follow the fine folds across the torso and near the forward leg. Their shallow ridges let the shape underneath remain visible."
+          },
+          {
+            "title": "Cloth lifting away",
+            "text": "Shift to a three-quarter view from the figure’s left if you can. Compare the projecting folds and their darker shadows with the light across the torso."
+          },
+          {
+            "title": "The ship’s prow",
+            "text": "Look below the figure. The base is carved as the front of a ship, which gives the goddess a place to land and turns a solitary figure into a scene."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Unknown",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "c. 200–175 BCE",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Parian marble (figure); Lartos marble (ship and plinth)",
+            "verification": "verified"
+          },
+          {
+            "label": "Height",
+            "value": "328 cm (figure); 564 cm (complete monument)",
+            "verification": "verified"
+          },
+          {
+            "label": "Museum listing",
+            "value": "Denon Wing, Room 703 (Daru staircase landing)",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Compare the cloth drawn tight against the body with the folds that lift away.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010252531",
+            "title": "Louvre Collections: Victoire de Samothrace"
+          },
+          {
+            "url": "https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory",
+            "title": "Louvre: The Daru staircase"
+          },
+          {
+            "url": "https://musee.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/an-uplifting-sight",
+            "title": "Louvre: An uplifting sight"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "希腊胜利女神尼刻仿佛正要降落在船首。这座纪念碑于1863年在萨莫色雷斯岛出土，原立于当地的众神圣所。船首让人联想到海上的胜利，但究竟是否纪念某一次海战，目前没有定论。",
+          "在卢浮宫，雕像立于达鲁楼梯上方。随着视角抬高，可以慢慢看清它的动势不只来自张开的双翼：有的衣纹轻薄地贴在身体上，有的却深深翻卷，向外伸展。大理石仿佛把看不见的风留住了。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "贴身的衣纹",
+            "text": "顺着躯干和向前的腿观察浅细的衣纹。它们没有遮住身体的形状，反而让轮廓更清楚。"
+          },
+          {
+            "title": "扬起的衣褶",
+            "text": "如果角度允许，从雕像左前方斜着看。对照向外突起的褶皱与躯干明亮的表面，留意阴影深浅的变化。"
+          },
+          {
+            "title": "脚下的船首",
+            "text": "把视线移到女神脚下。底座其实雕成了船的前部，让我们看到的不是一尊孤立的人像，而是落向船头的瞬间。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "不详",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "约公元前200至175年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "帕罗斯大理石（雕像）；拉尔托斯大理石（船首及基座）",
+            "verification": "verified"
+          },
+          {
+            "label": "高度",
+            "value": "雕像328厘米；整座纪念碑564厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆方展陈信息",
+            "value": "德农馆703号展厅（达鲁楼梯平台）",
+            "verification": "verified"
+          }
+        ],
+        "watch": "比较紧贴身体的薄衣与向外扬起的衣褶，看石头怎样表现风。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010252531",
+            "title": "Louvre Collections: Victoire de Samothrace"
+          },
+          {
+            "url": "https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory",
+            "title": "Louvre: The Daru staircase"
+          },
+          {
+            "url": "https://musee.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/an-uplifting-sight",
+            "title": "Louvre: An uplifting sight"
+          }
+        ]
+      }
+    },
+    "related": [
+      "venus",
+      "mona",
+      "liberty"
+    ],
+    "episode": 1,
+    "provenance": {
+      "reviewStage": "editorial-final-local-handoff",
+      "scriptReferences": {
+        "en": "scripts-final/en/winged-victory.txt",
+        "zh": "scripts-final/cn/winged-victory.txt"
+      },
+      "notes": [
+        "Replaced 244 cm with catalogue scope. No particular battle is identified as fact."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-14"
+      }
+    }
+  }
+]

@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';
+import brand from '../../../data/brand.json';
+const lang = 'zh'; const b = brand[lang].about;
+---
+<Base lang={lang} title={b.title} description={b.description} canonical="/zh/about/">
+  <section class="page-intro"><div class="eyebrow">关于</div><h1>关于 LearnToSeeMore</h1><p class="lede">{b.lede}</p></section>
+  <section class="about-grid">{b.sections.map(s => <div><h2>{s.heading}</h2><p>{s.text}</p></div>)}</section>
+</Base>
