@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "artworks": {
+    "card-sharp-with-the-ace-of-diamonds": {
+      "title": {
+        "en": "Card Sharp with the Ace of Diamonds",
+        "zh": "方块A的作弊者"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010066276",
+          "title": "Louvre Collections: The Cheat with the Ace of Diamonds",
+          "supports": "Object identity, artist, date, dimensions, medium, current catalogue location and historical context."
+        }
+      ],
+      "editorial_notes": [
+        "Supersedes the draft date c. 1636–1638. No inferred certainty about who knew exactly what."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/card-sharp.txt",
+        "zh": "scripts-final/cn/card-sharp.txt"
+      }
+    },
+    "code-of-hammurabi": {
+      "title": {
+        "en": "Code of Hammurabi",
+        "zh": "汉谟拉比法典"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010174436",
+          "title": "Code de Hammurabi | Louvre Collections",
+          "supports": "Object identity, authorship, date, medium, dimensions, room and catalogue context."
+        }
+      ],
+      "editorial_notes": [
+        "Used the Louvre’s reign date rather than an exact production year; avoided calling the text the first code, treating it as court transcripts, or reading the exchange of emblems literally."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/hammurabi.txt",
+        "zh": "scripts-final/cn/hammurabi.txt"
+      }
+    },
+    "equestrian-portrait-of-joachim-murat": {
+      "title": {
+        "en": "Equestrian Portrait of Joachim Murat",
+        "zh": "那不勒斯国王若阿尚·缪拉的马术肖像"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010064361",
+          "title": "Louvre Collections: Equestrian Portrait of Joachim Murat (RF 1973 29)",
+          "supports": "Identity, date range, Salon of 1812, dimensions, medium, tiger-skin saddlecloth, coastal landscape, volcano, and current room."
+        }
+      ],
+      "editorial_notes": [
+        "Used the catalogue date range, not the script’s approximate commission date. Retained the volcano without naming it Vesuvius and did not treat the tiger skin as evidence of the Egyptian campaign."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/murat.txt",
+        "zh": "scripts-final/cn/murat.txt"
+      }
+    },
+    "great-sphinx-of-tanis": {
+      "title": {
+        "en": "Great Sphinx of Tanis",
+        "zh": "塔尼斯的斯芬克斯狮身人面像"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010010062",
+          "title": "Louvre Collections: Great Sphinx of Tanis (A 23 / N 23)",
+          "supports": "Material and measurements, discovery, posture, royal attributes, four royal names and competing dating attributions, room."
+        }
+      ],
+      "editorial_notes": [
+        "The attribution to Amenemhat II is one proposal; the catalogue also mentions a possible Fourth Dynasty date. Names were carved across periods; did not infer each ruler personally added a name or that all attest to original manufacture."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/sphinx.txt",
+        "zh": "scripts-final/cn/sphinx.txt"
+      }
+    },
+    "la-grande-odalisque": {
+      "title": {
+        "en": "La Grande Odalisque",
+        "zh": "大宫女"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010065566",
+          "title": "Louvre Collections: La Grande Odalisque",
+          "supports": "Object identity, artist, date, dimensions, medium, current catalogue location and historical context."
+        }
+      ],
+      "editorial_notes": [
+        "Omit exact vertebra count and factual claims about anatomical intent or actual harem interiors."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/grande-odalisque.txt",
+        "zh": "scripts-final/cn/grande-odalisque.txt"
+      }
+    },
+    "liberty-leading-the-people": {
+      "title": {
+        "en": "Liberty Leading the People",
+        "zh": "自由引导人民"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010065872",
+          "title": "Le 28 juillet 1830. La Liberté guidant le peuple | Louvre Collections",
+          "supports": "Object identity, authorship, date, medium, dimensions, room and catalogue context."
+        }
+      ],
+      "editorial_notes": [
+        "Distinguished July Revolution from 1789; central figure is an allegory. Avoided definitive occupations for the individuals and kept detail descriptions visual."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/liberty.txt",
+        "zh": "scripts-final/cn/liberty.txt"
+      }
+    },
+    "mona-lisa": {
+      "title": {
+        "en": "Mona Lisa",
+        "zh": "蒙娜丽莎"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010062370",
+          "title": "Portrait de Lisa Gherardini (La Joconde) | Louvre Collections",
+          "supports": "Object identity, authorship, date, medium, dimensions, room and catalogue context."
+        }
+      ],
+      "editorial_notes": [
+        "Catalogue gives unframed dimensions 79.4 × 53.4 cm. Kept recovery in 1913; omitted universal claims about gaze, smile and fame."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/mona-lisa.txt",
+        "zh": "scripts-final/cn/mona-lisa.txt"
+      }
+    },
+    "oath-of-the-horatii": {
+      "title": {
+        "en": "Oath of the Horatii",
+        "zh": "荷拉斯兄弟之誓"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010062239",
+          "title": "Le serment des Horaces | Louvre Collections",
+          "supports": "Object identity, authorship, date, medium, dimensions, room and catalogue context."
+        }
+      ],
+      "editorial_notes": [
+        "Louvre catalogue headline is 1784; its detailed provenance places probable execution and completion in 1785. Display labels show both without conflating them."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/horatii.txt",
+        "zh": "scripts-final/cn/horatii.txt"
+      }
+    },
+    "portrait-of-anne-of-cleves": {
+      "title": {
+        "en": "Portrait of Anne of Cleves",
+        "zh": "克里维斯的安妮肖像"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010062615",
+          "title": "Louvre Collections: Portrait of Anne of Cleves",
+          "supports": "Object identity, artist, date, dimensions, medium, current catalogue location and historical context."
+        },
+        {
+          "url": "https://www.louvre.fr/en/portrait-of-anne-of-cleves-by-hans-holbein-le-younger",
+          "title": "Louvre: Portrait of Anne of Cleves and its restoration",
+          "supports": "Portrait mission, varnish and restoration, brooch and bridal motto."
+        }
+      ],
+      "editorial_notes": [
+        "Distinguish the 2021 restoration decision from the date of completed treatment."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/anne-of-cleves.txt",
+        "zh": "scripts-final/cn/anne-of-cleves.txt"
+      }
+    },
+    "raft-of-the-medusa": {
+      "title": {
+        "en": "Raft of the Medusa",
+        "zh": "梅杜萨之筏"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010059199",
+          "title": "Louvre Collections: The Raft of the Medusa (INV 4884)",
+          "supports": "Object identity, ship grounding and raft, depicted distant ship, date, medium, dimensions and room."
+        },
+        {
+          "url": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+          "title": "Louvre visitor trail: Romanticism, topicality, sensuality…",
+          "supports": "Contemporary subject, reception and 1819 Salon."
+        }
+      ],
+      "editorial_notes": [
+        "Distinguished the finished canvas from the Louvre’s separately catalogued 1818 study. Described the frigate as running aground rather than sinking on impact; omitted figures for deaths and survivors as unnecessary."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/raft-of-medusa.txt",
+        "zh": "scripts-final/cn/raft-of-medusa.txt"
+      }
+    },
+    "rebellious-slave-and-dying-slave": {
+      "title": {
+        "en": "Rebellious Slave and Dying Slave",
+        "zh": "抗争的奴隶与垂死的奴隶"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010091871",
+          "title": "Louvre Collections: Rebellious Slave (MR 1589)",
+          "supports": "Identity, maker, material, measurements, dates, tomb history and current room."
+        },
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010091872",
+          "title": "Louvre Collections: Dying Slave (MR 1590)",
+          "supports": "Identity and second statue’s measured height; catalogue photographs and tomb history."
+        }
+      ],
+      "editorial_notes": [
+        "Used the Louvre’s shared date range and measurements. Omitted the script’s causal claim that removal from the tomb project explains the state of finish, and avoided assuming a prescribed modern viewing position."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/slaves.txt",
+        "zh": "scripts-final/cn/slaves.txt"
+      }
+    },
+    "sleeping-hermaphroditus": {
+      "title": {
+        "en": "Sleeping Hermaphroditus",
+        "zh": "沉睡的双性人"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010250571",
+          "title": "Hermaphrodite endormi | Louvre Collections",
+          "supports": "Object identity, authorship, date, medium, dimensions, room and catalogue context."
+        }
+      ],
+      "editorial_notes": [
+        "Catalogue dates the Roman figure to 100–150 CE; Bernini supplied mattress and pillow in 1620. Omitted myth details and avoided framing the staged viewpoints as a claim about real-world identity."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/hermaphroditus.txt",
+        "zh": "scripts-final/cn/hermaphroditus.txt"
+      }
+    },
+    "the-astronomer": {
+      "title": {
+        "en": "The Astronomer",
+        "zh": "天文学家"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010064324",
+          "title": "Louvre Collections: The Astronomer",
+          "supports": "Object identity, artist, date, dimensions, medium, current catalogue location and historical context."
+        }
+      ],
+      "editorial_notes": [
+        "Omit any firm claim about sitter identity; catalogue treats Leeuwenhoek identification as unproven."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/astronomer.txt",
+        "zh": "scripts-final/cn/astronomer.txt"
+      }
+    },
+    "the-coronation-of-napoleon": {
+      "title": {
+        "en": "The Coronation of Napoleon",
+        "zh": "拿破仑加冕"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010065720",
+          "title": "Louvre Collections: The Coronation of Napoleon",
+          "supports": "Object identity, artist, date, dimensions, medium, current catalogue location and historical context."
+        }
+      ],
+      "editorial_notes": [
+        "Identify Louvre INV 3699, not the later Versailles version. Omit sweeping claim that European monarchs were normally crowned by the pope."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/coronation.txt",
+        "zh": "scripts-final/cn/coronation.txt"
+      }
+    },
+    "the-death-of-sardanapalus": {
+      "title": {
+        "en": "The Death of Sardanapalus",
+        "zh": "萨达那帕勒之死"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010065757",
+          "title": "Louvre Collections: The Death of Sardanapalus",
+          "supports": "Object identity, artist, date, dimensions, medium, current catalogue location and historical context."
+        }
+      ],
+      "editorial_notes": [
+        "Describe Sardanapalus as legendary, not a securely identified historical last king. Distinguish painting date from Salon exhibition."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/death-of-sardanapalus.txt",
+        "zh": "scripts-final/cn/death-of-sardanapalus.txt"
+      }
+    },
+    "the-lacemaker": {
+      "title": {
+        "en": "The Lacemaker",
+        "zh": "花边女工"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010064918",
+          "title": "La Dentellière | Louvre Collections",
+          "supports": "Object identity, authorship, date, medium, dimensions, room and catalogue context."
+        }
+      ],
+      "editorial_notes": [
+        "Catalogue dimensions 24 × 21 cm, not 24.5 × 21 cm; sitter is not identified. No claim about optical equipment or Vermeer’s intent."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/lacemaker.txt",
+        "zh": "scripts-final/cn/lacemaker.txt"
+      }
+    },
+    "the-rape-of-the-sabine-women": {
+      "title": {
+        "en": "The Rape of the Sabine Women",
+        "zh": "强掳萨宾妇女"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010062438",
+          "title": "Louvre Collections: The Abduction of the Sabine Women (INV 7290)",
+          "supports": "Louvre version, legendary account, catalogue date, medium, dimensions, room and related Met version."
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/437329",
+          "title": "The Met: The Abduction of the Sabine Women (46.16)",
+          "supports": "Identifies other version, its title, and its separately catalogued date."
+        }
+      ],
+      "editorial_notes": [
+        "Used “abduction” in prose to make the subject clear; preserved stable page slug. Avoided asserting a fixed order or exact interval between versions given catalogue discussion."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/rape-of-sabine-women.txt",
+        "zh": "scripts-final/cn/rape-of-sabine-women.txt"
+      }
+    },
+    "the-sabine-women": {
+      "title": {
+        "en": "The Sabine Women",
+        "zh": "萨宾妇女"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010065426",
+          "title": "Louvre Collections: The Sabine Women (INV 3691)",
+          "supports": "Hersilia, Romulus, Tatius, intervening women and children as described in the catalogue; completion, medium, dimensions, room."
+        }
+      ],
+      "editorial_notes": [
+        "Did not repeat the script’s exact three-year interval or claim that Hersilia was Tatius’s daughter. Presented Poussin as a companion in subject, not a formal first installment."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/sabine-women.txt",
+        "zh": "scripts-final/cn/sabine-women.txt"
+      }
+    },
+    "the-young-martyr": {
+      "title": {
+        "en": "The Young Martyr",
+        "zh": "年轻的殉道者"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010066492",
+          "title": "Louvre Collections: La Jeune Martyre",
+          "supports": "RF 1038; variant title, artist, date, medium, dimensions and current listing."
+        }
+      ],
+      "editorial_notes": [
+        "Paris Room 701 is stale; museum catalogue lists Louvre-Lens. Do not invent an identified historical martyr or claim to know the reason she was killed."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/young-martyr.txt",
+        "zh": "scripts-final/cn/young-martyr.txt"
+      }
+    },
+    "venus-de-milo": {
+      "title": {
+        "en": "Venus de Milo",
+        "zh": "米洛的维纳斯"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010277627",
+          "title": "Louvre Collections: Vénus de Milo",
+          "supports": "Object Ma 399; discovery, identification, material, measurements, date, arm attachment and room."
+        }
+      ],
+      "editorial_notes": [
+        "Keep the identification conventional, not definitive; no arm reconstruction is endorsed."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/venus-de-milo.txt",
+        "zh": "scripts-final/cn/venus-de-milo.txt"
+      }
+    },
+    "virgin-and-child-with-saint-anne": {
+      "title": {
+        "en": "The Virgin and Child with Saint Anne",
+        "zh": "圣母子与圣安妮"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010066107",
+          "title": "Louvre Collections: La Sainte Anne",
+          "supports": "INV 776; iconography, evolution of composition, attribution, date, medium, present panel and room."
+        }
+      ],
+      "editorial_notes": [
+        "Do not assert character thoughts or a continuous decade of active painting. The current panel is wider than the original."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/virgin-child-st-anne.txt",
+        "zh": "scripts-final/cn/virgin-child-st-anne.txt"
+      }
+    },
+    "wedding-at-cana": {
+      "title": {
+        "en": "Wedding at Cana",
+        "zh": "迦拿的婚宴"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010064382",
+          "title": "Louvre Collections: Les Noces de Cana",
+          "supports": "INV 142; artist, setting, medium, measurements, commission, date, room."
+        },
+        {
+          "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana",
+          "title": "Louvre: The Salle des États",
+          "supports": "Biblical narrative, transposition to Venetian banquet and positioning opposite the Mona Lisa."
+        }
+      ],
+      "editorial_notes": [
+        "No definite identification of the white-clad musician as Veronese. The Gospel’s six jars are not asserted to be readily countable in the painting."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/wedding-at-cana.txt",
+        "zh": "scripts-final/cn/wedding-at-cana.txt"
+      }
+    },
+    "winged-victory-of-samothrace": {
+      "title": {
+        "en": "The Winged Victory of Samothrace",
+        "zh": "萨莫色雷斯胜利女神"
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010252531",
+          "title": "Louvre Collections: Victoire de Samothrace",
+          "supports": "Ma 2369; dates, discovery, materials, separate figure and monument dimensions and room."
+        },
+        {
+          "url": "https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory",
+          "title": "Louvre: The Daru staircase",
+          "supports": "Sanctuary, Nike alighting on ship and present Louvre setting."
+        },
+        {
+          "url": "https://musee.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/an-uplifting-sight",
+          "title": "Louvre: An uplifting sight",
+          "supports": "Left three-quarter viewpoint and drapery."
+        }
+      ],
+      "editorial_notes": [
+        "Replaced 244 cm with catalogue scope. No particular battle is identified as fact."
+      ],
+      "script_references": {
+        "en": "scripts-final/en/winged-victory.txt",
+        "zh": "scripts-final/cn/winged-victory.txt"
+      }
+    }
+  }
+}

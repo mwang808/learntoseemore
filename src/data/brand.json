@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "en": {
+    "home": {
+      "title": "LearnToSeeMore | A Closer Look at Art",
+      "description": "Short films and artwork guides in English and Chinese. Start with one detail and see what changes when you look again.",
+      "eyebrow": "A closer look at the world",
+      "lede": "A smile with no clear edge. A gust of wind carved in marble. Start with one detail, watch its story, and see what you notice when you look again.",
+      "primaryCta": "Start with the Mona Lisa",
+      "featuredHeading": "Three details worth a second look",
+      "steps": [
+        {
+          "label": "01 · Watch",
+          "text": "Get the story in a short film."
+        },
+        {
+          "label": "02 · Look",
+          "text": "Find a detail in the artwork."
+        },
+        {
+          "label": "03 · Discover",
+          "text": "See what that detail changes."
+        }
+      ],
+      "collectionCaption": "23 works at the Louvre · Short films in English and Chinese",
+      "collectionCta": "Explore the collection"
+    },
+    "about": {
+      "title": "About | LearnToSeeMore",
+      "description": "Learn why our short films and artwork guides begin with something you can see for yourself.",
+      "lede": "LearnToSeeMore makes short films and guides for people who want more out of looking at art. You don’t need to know a painter’s name to notice where a line leads your eye.",
+      "sections": [
+        {
+          "heading": "How we look",
+          "text": "We start with something you can point to: a hand, a fold of cloth, a patch of light. The film tells the story; the guide brings you back to the work to see how that detail changes what you notice."
+        },
+        {
+          "heading": "Where we start",
+          "text": "Our first collection takes us to the Louvre. Every work has a short film and a guide in English and Chinese. Use them before a museum visit, beside an artwork, or wherever you have a few minutes to look."
+        }
+      ]
+    },
+    "collection": {
+      "title": "Louvre Masterpieces | LearnToSeeMore",
+      "description": "Explore 23 works from the Louvre through bilingual short films and close-looking guides.",
+      "lede": "What makes carved cloth seem to catch the wind? How can a painter let us in on a card trick without a word? Choose a work and start with the detail that catches your eye.",
+      "caption": "23 works, each with a guide and short films in English and Chinese."
+    },
+    "videos": {
+      "title": "Videos | LearnToSeeMore",
+      "description": "Find the short film for any of our 23 Louvre guides and switch between English and Chinese on the artwork page.",
+      "heading": "Watch & discover",
+      "lede": "Pick a work to go straight to its short film. Switch between English and Chinese in the player, then scroll down for the details you can look for in the artwork."
+    }
+  },
+  "zh": {
+    "home": {
+      "title": "LearnToSeeMore | 从一个细节看懂艺术",
+      "description": "中英文艺术短片与作品导读。从一个细节看起，再回头看看，你会发现什么？",
+      "eyebrow": "换一种方式看世界",
+      "lede": "一抹看不清轮廓的微笑，一阵刻在大理石里的风。先挑一个细节，听听它的故事。再回头看作品，看看这一次你会注意到什么。",
+      "primaryCta": "从蒙娜丽莎看起",
+      "featuredHeading": "三个值得多看一眼的细节",
+      "steps": [
+        {
+          "label": "01 · 看短片",
+          "text": "用几分钟听一段作品里的故事。"
+        },
+        {
+          "label": "02 · 找细节",
+          "text": "回到作品，找到那个容易错过的地方。"
+        },
+        {
+          "label": "03 · 再看一眼",
+          "text": "看看这个细节怎样改变你的第一印象。"
+        }
+      ],
+      "collectionCaption": "23 件卢浮宫馆藏 · 中英文短片",
+      "collectionCta": "探索全部作品"
+    },
+    "about": {
+      "title": "关于 | LearnToSeeMore",
+      "description": "LearnToSeeMore 结合中英文短片与作品导读，陪你从看得见的细节入手，自己看懂作品。",
+      "lede": "LearnToSeeMore 用短片和导读，陪你多看懂一点艺术。不必先记住画家的名字，也能看见一根线是怎样把目光引向画面另一头的。",
+      "sections": [
+        {
+          "heading": "我们怎么看",
+          "text": "从一个可以指给别人看的地方开始：一只手、一处衣褶，或是一小片亮光。短片讲故事，导读带你回到作品，看看这个细节会不会让你读出另一层意思。"
+        },
+        {
+          "heading": "从卢浮宫开始",
+          "text": "卢浮宫名作是我们的第一个系列。每件作品都有中英文短片和导读。去博物馆前可以先看，站在作品前可以对照着看，在家也可以慢慢看。"
+        }
+      ]
+    },
+    "collection": {
+      "title": "卢浮宫名作 | LearnToSeeMore",
+      "description": "通过中英文短片和细节赏析，探索 23 件卢浮宫馆藏作品。",
+      "lede": "衣褶是石头刻的，为什么像迎着风？一桌人不说一句话，画家怎么让你先看出有人出老千？挑一件作品，从最吸引你的地方看起。",
+      "caption": "共 23 件作品，每件都配有中英文短片和导读。"
+    },
+    "videos": {
+      "title": "视频 | LearnToSeeMore",
+      "description": "在这里找到 23 件卢浮宫作品的短片，并在作品页切换中英文。",
+      "heading": "观看与发现",
+      "lede": "点一件作品，直接跳到短片。播放器上方可以切换中英文；看完往下翻，就能对照作品细看刚才容易错过的地方。"
+    }
+  }
+}

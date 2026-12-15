@@ -1,0 +1,12 @@
+---
+const { artwork, lang = 'en', anchor = '' } = Astro.props;
+const zh = lang === 'zh';
+const href = `${zh ? '/zh' : ''}/artworks/${artwork.slug}/${anchor}`;
+const meta = artwork.date[lang] ? `${artwork.artist[lang]} · ${artwork.date[lang]}` : artwork.artist[lang];
+---
+<a class="art-card" href={href}>
+  {artwork.image ? <img src={artwork.image} alt={artwork.alt[lang]} loading="lazy" /> : <div class="card-image-missing" role="img" aria-label={zh ? '作品图片待补充' : 'Artwork image pending'}>{zh ? '图片待补充' : 'Image pending'}</div>}
+  <h3 class="card-title">{artwork.title[lang]}</h3>
+  <div class="card-meta">{meta}</div>
+  <p class="card-hook">{artwork.hook[lang]}</p>
+</a>

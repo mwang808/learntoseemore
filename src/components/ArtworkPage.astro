@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import ArtworkCard from './ArtworkCard.astro';
+import allArtworks from '../data/artworks.json';
+const { artwork, lang = 'en' } = Astro.props;
+const zh = lang === 'zh';
+const copy = artwork.content[lang];
+const video = artwork.videos[lang];
+const related = allArtworks.filter(a => artwork.related?.includes(a.id) && a.id !== artwork.id).slice(0,3);
+const title = artwork.title[lang];
+const canonical = `${zh ? '/zh' : ''}/artworks/${artwork.slug}/`;
+---
+<Base lang={lang} title={`${title} | LearnToSeeMore`} canonical={canonical} description={artwork.hook[lang]} socialImage={artwork.image || undefined}>
+  <div class="breadcrumb"><a href={zh ? '/zh/louvre-masterpieces/' : '/louvre-masterpieces/'}>{zh ? '卢浮宫名作' : 'Louvre Masterpieces'}</a> / {title}</div>
+  <header class="artwork-head"><div class="eyebrow">{zh ? '卢浮宫馆藏' : 'Louvre collection'}</div><h1>{title}</h1><div class="other-title">{artwork.title[zh ? 'en' : 'zh']}</div><p class="hook">{artwork.hook[lang]}</p></header>
+  <figure class="hero-image">
+    <img src={artwork.image} alt={artwork.alt[lang]} fetchpriority="high" />
+    <figcaption class="caption">{zh ? '图片：' : 'Image: '}{artwork.imageCredit.credit} · {artwork.imageCredit.licence}</figcaption>
+  </figure>
+  <section class="watch" id="watch">
+    <h2>{zh ? '观看视频' : 'Watch the video'}</h2>
+    <p>{copy.watch}</p>
+    <div class="video-tabs" role="group" aria-label={zh ? '视频语言' : 'Video language'}>
+      <button type="button" data-video-lang="en" aria-pressed={!zh}>English · {artwork.videos.en.duration}</button>
+      <button type="button" data-video-lang="zh" aria-pressed={zh}>中文 · {artwork.videos.zh.duration}</button>
+    </div>
+    <div class="video-frame"><iframe data-video-frame src={`https://www.youtube-nocookie.com/embed/${video.id}`} title={zh ? '中文版视频' : 'English video'} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <p class="caption"><a class="text-link" data-video-link href={video.url} target="_blank" rel="noopener">{zh ? '在 YouTube 观看' : 'Watch on YouTube'} ↗</a></p>
+  </section>
+  <div class="art-layout">
+    <article class="article-copy">
+      <h2>{zh ? '作品简介' : 'About the Artwork'}</h2>
+      {copy.intro.map(p => <p>{p}</p>)}
+      <h2>{zh ? '细节赏析' : 'A Closer Look'}</h2>
+      <ol class="look-list">{copy.whatToLookFor.map(item => <li><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ol>
+    </article>
+    <aside class="facts"><h2>{zh ? '基本信息' : 'Key facts'}</h2>
+      <dl>{copy.facts.map(f => <div class="fact"><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+    </aside>
+  </div>
+  {related.length > 0 && <section class="related"><h2>{zh ? '相关作品' : 'Related works'}</h2><div class="art-grid">{related.map(a => <ArtworkCard artwork={a} lang={lang} />)}</div></section>}
+  <section class="credits"><h2>{zh ? '图片署名与来源' : 'Image credits & sources'}</h2>
+    <ul>{copy.sources.map(s => <li><a href={s.url}>{s.title}</a></li>)}</ul>
+    <p><strong>{zh ? '图片署名：' : 'Image credit: '}</strong><a href={artwork.imageCredit.sourcePage}>{artwork.imageCredit.credit}</a> · {artwork.imageCredit.licence}</p>
+  </section>
+</Base>
+<script define:vars={{ videoRecords: artwork.videos }}>
+const buttons = document.querySelectorAll('[data-video-lang]');
+buttons.forEach(button => button.addEventListener('click', () => {
+  const lang = button.dataset.videoLang;
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+  const record = videoRecords?.[lang];
+  const frame = document.querySelector('[data-video-frame]');
+  const link = document.querySelector('[data-video-link]');
+  if (frame && record?.id) { frame.src = `https://www.youtube-nocookie.com/embed/${record.id}`; frame.title = lang === 'zh' ? '中文版视频' : 'English video'; }
+  if (link && record?.url) link.href = record.url;
+}));
+</script>

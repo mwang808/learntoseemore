@@ -1,0 +1,186 @@
+{
+  "murat": {
+    "file": "public/images/murat.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Equestrian_portrait_of_Joachim_Murat.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Equestrian_portrait_of_Joachim_Murat.jpg/1280px-Equestrian_portrait_of_Joachim_Murat.jpg",
+    "credit": "Antoine-Jean Gros, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "slaves": {
+    "file": "public/images/slaves.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dying_slave_Louvre_MR_1590,_Louvre.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Dying_slave_Louvre_MR_1590%2C_Louvre.jpg/1280px-Dying_slave_Louvre_MR_1590%2C_Louvre.jpg",
+    "credit": "Wilfredo Rafael Rodriguez Hernandez (Wilfredor), via Wikimedia Commons",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "sabine-women": {
+    "file": "public/images/sabine-women.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_(Louvre_INV_3691).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Intervention_of_the_Sabine_Women_-_David_%28Louvre_INV_3691%29.jpg/1280px-The_Intervention_of_the_Sabine_Women_-_David_%28Louvre_INV_3691%29.jpg",
+    "credit": "Jacques-Louis David, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "rape-sabine": {
+    "file": "public/images/rape-sabine.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_;_MR_2335.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_%3B_MR_2335.jpg/1280px-L%27Enl%C3%A8vement_des_Sabines_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7290_%3B_MR_2335.jpg",
+    "credit": "Nicolas Poussin; photo Shonagon, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "anne-of-cleves": {
+    "file": "public/images/anne-of-cleves.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Anne_de_Cl%C3%A8ves_-_Hans_Holbein_le_Jeune_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1348_;_MR_756_-_version_2.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Anne_de_Cl%C3%A8ves_-_Hans_Holbein_le_Jeune_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1348_%3B_MR_756_-_version_2.jpg/1280px-Anne_de_Cl%C3%A8ves_-_Hans_Holbein_le_Jeune_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1348_%3B_MR_756_-_version_2.jpg",
+    "credit": "Hans Holbein the Younger; photo Shonagon, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "hammurabi": {
+    "file": "public/images/hammurabi.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+    "credit": "Mbzt, via Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "sphinx": {
+    "file": "public/images/sphinx.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_;_A_23_;_Salt_3837.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_%3B_A_23_%3B_Salt_3837.jpg/1280px-Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_%3B_A_23_%3B_Salt_3837.jpg",
+    "credit": "Shonagon, via Wikimedia Commons",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "hermaphroditus": {
+    "file": "public/images/hermaphroditus.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sleeping_Hermaphroditus,_Louvre_Museum,_Paris_14_July_2013.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Sleeping_Hermaphroditus%2C_Louvre_Museum%2C_Paris_14_July_2013.jpg/1280px-Sleeping_Hermaphroditus%2C_Louvre_Museum%2C_Paris_14_July_2013.jpg",
+    "credit": "Pierre-Yves Beaudouin, via Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "young-martyr": {
+    "file": "public/images/young-martyr.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:La_Jeune_Martyre_-_Paul_Delaroche_-_Muse_du_Louvre_Peintures_RF_1038.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/La_Jeune_Martyre_-_Paul_Delaroche_-_Muse_du_Louvre_Peintures_RF_1038.jpg/1280px-La_Jeune_Martyre_-_Paul_Delaroche_-_Muse_du_Louvre_Peintures_RF_1038.jpg",
+    "credit": "Paul Delaroche, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "astronomer": {
+    "file": "public/images/astronomer.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1280px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+    "credit": "Johannes Vermeer, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "lacemaker": {
+    "file": "public/images/lacemaker.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_(c.1669-1671).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg/1280px-Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg",
+    "credit": "Johannes Vermeer / Musée du Louvre, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "horatii": {
+    "file": "public/images/horatii.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David,_Le_Serment_des_Horaces.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Jacques-Louis_David%2C_Le_Serment_des_Horaces.jpg/1280px-Jacques-Louis_David%2C_Le_Serment_des_Horaces.jpg",
+    "credit": "Jacques-Louis David, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "card-sharp": {
+    "file": "public/images/card-sharp.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg/1280px-Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg",
+    "credit": "Georges de La Tour; photo Shonagon, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "wedding-cana": {
+    "file": "public/images/wedding-cana.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_;_MR_384.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg/1280px-Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg",
+    "credit": "Paolo Veronese; photo Shonagon, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "raft": {
+    "file": "public/images/raft.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+    "credit": "Théodore Géricault, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "sardanapalus": {
+    "file": "public/images/sardanapalus.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMort_de_Sardanapale_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2346.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mort_de_Sardanapale_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2346.jpg/1280px-Mort_de_Sardanapale_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eugène Delacroix, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "odalisque": {
+    "file": "public/images/odalisque.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AJean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg/1280px-Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jean-Auguste-Dominique Ingres, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "anne": {
+    "file": "public/images/anne.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALeonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg/1280px-Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Leonardo da Vinci / C2RMF, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "coronation": {
+    "file": "public/images/coronation.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AJacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg/1280px-Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jacques-Louis David, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "liberty": {
+    "file": "public/images/liberty.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALa_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/1280px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eugène Delacroix, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "venus": {
+    "file": "public/images/venus.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVenus_de_Milo_from_Paris_Project%2C_44.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Venus_de_Milo_from_Paris_Project%2C_44.jpg/1280px-Venus_de_Milo_from_Paris_Project%2C_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez (Wilfredor), via Wikimedia Commons",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mona": {
+    "file": "public/images/mona.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1280px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Leonardo da Vinci / C2RMF, via Wikimedia Commons",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "winged": {
+    "file": "public/images/winged.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANike_of_Samothrace%2C_Paris%2C_Louvre.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Nike_of_Samothrace%2C_Paris%2C_Louvre.jpg/1280px-Nike_of_Samothrace%2C_Paris%2C_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez (Wilfredor), via Wikimedia Commons",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+}
