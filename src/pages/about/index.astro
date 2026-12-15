@@ -7,5 +7,5 @@ const lang = 'en'; const b = brand[lang].about;
 <Base lang={lang} title={b.title} description={b.description} canonical="/about/">
   <section class="page-intro"><div class="eyebrow">About</div><h1>About LearnToSeeMore</h1><p class="lede">{b.lede}</p></section>
   <section class="about-grid">{b.sections.map(s => <div><h2>{s.heading}</h2><p>{s.text}</p></div>)}</section>
-  {KO_FI_URL && <section class="section"><p><a class="support-btn" data-support-link="about" style="display:inline-block;text-decoration:none;font-size:16px;padding:12px 22px" href={KO_FI_URL} target="_blank" rel="noopener">Support us on Ko-fi ↗</a></p></section>}
+  {KO_FI_URL && <section class="section"><p><a class="support-btn" data-support-link="about" style="display:inline-block;text-decoration:none;font-size:16px;padding:12px 22px" href={KO_FI_URL} target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path d="M4 9h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M8 3c0 1-1 1.5-1 2.5M12 3c0 1-1 1.5-1 2.5"/></svg>Support us on Ko-fi ↗</a></p></section>}
 </Base>
