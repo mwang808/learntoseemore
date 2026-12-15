@@ -42,7 +42,7 @@ const enPath = canonical.replace(/^\/zh(?=\/)/, '') || '/';
     <div class="language"><a data-lang-switch="en" href={enPath} aria-current={!zh ? 'page' : undefined}>EN</a><span> | </span><a data-lang-switch="zh" href={switchPath} aria-current={zh ? 'page' : undefined}>中文</a></div>
   </header>
   <main id="main-content"><slot /></main>
-  <footer class="site-footer"><div><img src="/images/ltsm-logo.svg" alt="" /><span>Look deeper. See more.</span></div><p class="footer-links"><a href={zh ? '/zh/privacy/' : '/privacy/'}>{zh ? '隐私说明' : 'Privacy'}</a>{KO_FI_URL && <a data-support-link="footer" href={KO_FI_URL} target="_blank" rel="noopener">{zh ? '支持我们' : 'Support us'}</a>}<span>© {new Date().getFullYear()} LearnToSeeMore</span></p></footer>
+  <footer class="site-footer"><div><img src="/images/ltsm-logo.svg" alt="" /><span>Look deeper. See more.</span></div><p class="footer-links"><a href={zh ? '/zh/privacy/' : '/privacy/'}>{zh ? '隐私说明' : 'Privacy'}</a><button type="button" data-privacy-settings style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer">{zh ? '隐私设置' : 'Privacy settings'}</button>{KO_FI_URL && <a data-support-link="footer" href={KO_FI_URL} target="_blank" rel="noopener">{zh ? '支持我们' : 'Support us'}</a>}<span>© {new Date().getFullYear()} LearnToSeeMore</span></p></footer>
   <Analytics lang={lang} {...analytics} />
 </body>
 </html>

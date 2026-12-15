@@ -69,11 +69,16 @@ const enabled = Boolean(GA4_MEASUREMENT_ID);
   else if (measurementId && consent !== 'denied' && banner) banner.hidden = false;
   banner?.querySelectorAll('[data-consent]').forEach((btn) => {
     btn.addEventListener('click', () => {
+      const wasGranted = consent === 'granted';
       consent = btn.dataset.consent;
       try { localStorage.setItem(KEY, consent); } catch {}
       banner.hidden = true;
       if (consent === 'granted') loadGtag();
+      else if (wasGranted) location.reload(); // stop already-loaded GA
     });
+  });
+  document.querySelectorAll('[data-privacy-settings]').forEach((btn) => {
+    btn.addEventListener('click', () => { if (banner) banner.hidden = false; });
   });
   document.querySelectorAll('[data-lang-switch]').forEach((a) => {
     a.addEventListener('click', () => window.ltsTrack('language_switch', { video_language: a.dataset.langSwitch }));
