@@ -1,5 +1,185 @@
 [
   {
+    "id": "louis-xiv",
+    "slug": "portrait-of-louis-xiv",
+    "status": "published",
+    "title": {
+      "en": "Portrait of Louis XIV",
+      "zh": "路易十四肖像"
+    },
+    "artist": {
+      "en": "Hyacinthe Rigaud",
+      "zh": "亚森特·里戈"
+    },
+    "date": {
+      "en": "1701",
+      "zh": "1701年"
+    },
+    "hook": {
+      "en": "A ballet pose, red heels, and a face that does not hide the king's age.",
+      "zh": "芭蕾舞姿态、红色高跟鞋，和一张没有掩饰岁月的面容。"
+    },
+    "alt": {
+      "en": "Rigaud's Portrait of Louis XIV in blue velvet robe with golden fleurs-de-lis and red heels",
+      "zh": "里戈《路易十四肖像》，国王身穿绣金色百合花的蓝色天鹅绒王袍，脚踩红色高跟鞋"
+    },
+    "image": "/images/louis-xiv.jpg",
+    "imageCredit": {
+      "status": "verified",
+      "credit": "Hyacinthe Rigaud, via Wikimedia Commons",
+      "licence": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+      "note": "Source file (1390x1975, matching staged image) and PD-art licence verified on Wikimedia Commons 2026-12-17."
+    },
+    "videos": {
+      "en": {
+        "id": "fmWzynHxxa8",
+        "url": "https://www.youtube.com/watch?v=fmWzynHxxa8",
+        "duration": "1:41",
+        "title": "Learn to See More: Portrait of Louis XIV"
+      },
+      "zh": {
+        "id": "6PwwTAuf3j8",
+        "url": "https://www.youtube.com/watch?v=6PwwTAuf3j8",
+        "duration": "1:44",
+        "title": "游客看卢浮宫: 路易十四肖像"
+      }
+    },
+    "content": {
+      "en": {
+        "intro": [
+          "In 1701, Hyacinthe Rigaud painted Louis XIV in a portrait that presents the French monarch as the embodiment of royal authority. The elaborate coronation robes, ceremonial objects and theatrical setting turn a likeness of the king into an image of monarchy itself."
+        ],
+        "whatToLookFor": [
+          {
+            "title": "The fleur-de-lis on the blue coronation mantle:",
+            "text": "a visual emblem of French monarchy."
+          },
+          {
+            "title": "The exposed legs and elegant stance:",
+            "text": "a carefully staged pose that conveys grace and confidence."
+          },
+          {
+            "title": "The sword, sceptre and crown:",
+            "text": "ceremonial symbols that reinforce royal authority."
+          },
+          {
+            "title": "The sweeping curtain and monumental column:",
+            "text": "a theatrical setting that magnifies the king’s presence."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Creator",
+            "value": "Hyacinthe Rigaud",
+            "verification": "verified"
+          },
+          {
+            "label": "Date",
+            "value": "1701",
+            "verification": "verified"
+          },
+          {
+            "label": "Medium",
+            "value": "Oil on canvas",
+            "verification": "verified"
+          },
+          {
+            "label": "Dimensions",
+            "value": "277 × 194 cm",
+            "verification": "verified"
+          },
+          {
+            "label": "Inventory",
+            "value": "INV 7492",
+            "verification": "verified"
+          }
+        ],
+        "watch": "Move from the red heels up the robe to the face, and notice where reality gives way to idealization.",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010066115",
+            "title": "Louvre Collections: Portrait of Louis XIV"
+          }
+        ]
+      },
+      "zh": {
+        "intro": [
+          "1701年，亚森特·里戈为法国国王路易十四创作了这幅肖像。华丽的加冕礼服、象征王权的礼仪器物以及富有戏剧性的背景，使这幅作品不仅呈现国王的容貌，更塑造了王权的形象。"
+        ],
+        "whatToLookFor": [
+          {
+            "title": "蓝色加冕披风上的百合花纹：",
+            "text": "法国王室的视觉标志。"
+          },
+          {
+            "title": "显露的双腿与优雅的站姿：",
+            "text": "经过精心安排的姿态，传递优雅与自信。"
+          },
+          {
+            "title": "宝剑、权杖与王冠：",
+            "text": "强化王权形象的礼仪象征。"
+          },
+          {
+            "title": "宽大的帷幕与高大的立柱：",
+            "text": "富有戏剧性的背景，凸显国王的威仪。"
+          }
+        ],
+        "facts": [
+          {
+            "label": "作者",
+            "value": "亚森特·里戈",
+            "verification": "verified"
+          },
+          {
+            "label": "年代",
+            "value": "1701年",
+            "verification": "verified"
+          },
+          {
+            "label": "材质",
+            "value": "布面油画",
+            "verification": "verified"
+          },
+          {
+            "label": "尺寸",
+            "value": "277 × 194厘米",
+            "verification": "verified"
+          },
+          {
+            "label": "馆藏编号",
+            "value": "INV 7492",
+            "verification": "verified"
+          }
+        ],
+        "watch": "从红色高跟鞋沿王袍看到面容，留意真实与理想化在哪里交汇。",
+        "sources": [
+          {
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010066115",
+            "title": "卢浮宫馆藏：路易十四肖像"
+          }
+        ]
+      }
+    },
+    "related": [
+      "coronation",
+      "odalisque",
+      "sardanapalus"
+    ],
+    "episode": 24,
+    "provenance": {
+      "reviewStage": "staging-2026-12-17",
+      "notes": [
+        "Staging only; no production deploy. Exact EN/ZH editorial copy supplied by Min (ChatGPT-designed) applied verbatim 2026-12-17, mapped to existing template intro/details fields. Image credit verified 2026-12-17; Horatii source URL restored to cl010062239."
+      ],
+      "editorialApproval": {
+        "approvedBy": "Min",
+        "date": "2026-12-17",
+        "scope": "staging only"
+      }
+    }
+  },
+  {
     "id": "sardanapalus",
     "slug": "the-death-of-sardanapalus",
     "status": "published",
